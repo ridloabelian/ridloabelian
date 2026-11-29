@@ -228,6 +228,13 @@ OVERRIDES: dict[str, str] = {
     "zhuyansen/awesome-ai-reverse-engineering": "cybersecurity-osint-red-team",
     "morluto/awesome-reverse-engineering": "cybersecurity-osint-red-team",
     "TkgJamuKeliling/bulk-key-harvester": "automation-bots-growth",
+    "xikhar/papercraft": "creative-multimodal-ai",
+    "danielgatis/rembg": "creative-multimodal-ai",
+    "crmne/zapfast": "os-utilities-macos-mobile",
+    "lucasapolinarioo/zapfast-plus": "os-utilities-macos-mobile",
+    "huilang-me/CF-Server-Monitor": "devops-cloud-self-hosted",
+    "screenpipe/screenpipe": "ai-agents-coding-assistants",
+    "wici-ai/inferssd": "llms-local-inference-rag",
 }
 
 
@@ -412,6 +419,7 @@ def classify_repo(repo_info: dict) -> str:
         "lottie", "gsap", "explainer", "comfyui", "veo", "seedance", "sora", "opentoonz", "photogimp",
         "photo editor", "photocraft", "lightcraft", "filmcraft", "vectorcraft", "effectcraft", "designcraft",
         "soundcraft", "artcraft", "blender", "gallery-dl", "youtube-to-markdown", "pipecat",
+        "background-removal", "super-resolution", "image-restoration", "rembg",
     ]):
         return "creative-multimodal-ai"
 
