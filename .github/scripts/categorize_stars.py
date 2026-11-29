@@ -23,7 +23,7 @@ LIST_DESCRIPTIONS: dict[str, str] = {
     "llms-local-inference-rag": "Local LLM engines (llama.cpp, MLX, Ollama, OpenVINO), Jev/System-1 decision models, AI gateways & vector/graph RAG",
     "creative-multimodal-ai": "AI video & motion graphics (Remotion, Motion Canvas, Manim, HyperFrames), Whisper/TTS dubbing, Blender/Godot 3D & pure-Rust creative apps",
     "business-fintech-career": "Quant & IDX/crypto trading bots, open-source CRM/billing/ERP (Odoo, Twenty, Hyperswitch), WhatsApp Cloud & career ops",
-    "cybersecurity-osint-red-team": "Autonomous pentesting & bug-hunting agents, AI skill/code security scanners, OSINT engines, Nuclei & red-team payloads",
+    "cybersecurity-osint-red-team": "Autonomous pentesting & bug-hunting agents, reverse engineering (REA, Ghidra, Frida, radare2), AI security scanners, OSINT engines & red-team payloads",
     "devops-cloud-self-hosted": "Cloudflare Workers/D1/R2 edge apps, Docker & PaaS (Dokploy, Arcane), observability, mail servers & self-hosted homelabs",
     "awesome-lists-resources": "Curated developer directories, engineering roadmaps, system design handbooks, free LLM/cloud tiers & open-source books",
     "automation-bots-growth": "AI browser automation (Skyvern, Stagehand, Playwright), multi-channel publishing, growth/ads intelligence & web scrapers",
@@ -212,6 +212,22 @@ OVERRIDES: dict[str, str] = {
     "Orkas-AI/Orkas": "ai-agents-coding-assistants",
     "manaflow-ai/cmux": "devtools-cli-terminal",
     "plastic-labs/honcho": "llms-local-inference-rag",
+    "NationalSecurityAgency/ghidra": "cybersecurity-osint-red-team",
+    "mrexodia/ida-pro-mcp": "cybersecurity-osint-red-team",
+    "skylot/jadx": "cybersecurity-osint-red-team",
+    "iBotPeaches/Apktool": "cybersecurity-osint-red-team",
+    "frida/frida": "cybersecurity-osint-red-team",
+    "icsharpcode/ILSpy": "cybersecurity-osint-red-team",
+    "radareorg/radare2": "cybersecurity-osint-red-team",
+    "x64dbg/x64dbg": "cybersecurity-osint-red-team",
+    "WerWolv/ImHex": "cybersecurity-osint-red-team",
+    "angr/angr": "cybersecurity-osint-red-team",
+    "dnSpyEx/dnSpy": "cybersecurity-osint-red-team",
+    "rizinorg/rizin": "cybersecurity-osint-red-team",
+    "EpicGames/raddebugger": "cybersecurity-osint-red-team",
+    "zhuyansen/awesome-ai-reverse-engineering": "cybersecurity-osint-red-team",
+    "morluto/awesome-reverse-engineering": "cybersecurity-osint-red-team",
+    "TkgJamuKeliling/bulk-key-harvester": "automation-bots-growth",
 }
 
 
@@ -383,7 +399,9 @@ def classify_repo(repo_info: dict) -> str:
         "bug hunting", "bughunter", "jailbreak", "vulnerability", "nuclei", "wazuh", "gitleaks",
         "mitmproxy", "port scanner", "rustscan", "rubber ducky", "badusb", "hacking", "ai-cybersecurity",
         "skillspector", "codex-security", "security-audit", "threat modeling", "blue defense", "adversarial-ai",
-        "curl-impersonate",
+        "curl-impersonate", "reverse-engineering", "reverse engineering", "decompiler", "disassembler",
+        "binary-analysis", "binary analysis", "hex-editor", "hex editor", "malware-analysis",
+        "ghidra", "radare2", "x64dbg", "apktool", "imhex", "dnspy", "ilspy", "ida-pro",
     ]):
         return "cybersecurity-osint-red-team"
 
