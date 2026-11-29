@@ -236,6 +236,8 @@ OVERRIDES: dict[str, str] = {
     "screenpipe/screenpipe": "ai-agents-coding-assistants",
     "wici-ai/inferssd": "llms-local-inference-rag",
     "Tonejs/Tone.js": "creative-multimodal-ai",
+    "patch-gg/pixelfx": "creative-multimodal-ai",
+    "yihui-dev/awesome-opus5-5-videos": "awesome-lists-resources",
 }
 
 
@@ -421,6 +423,7 @@ def classify_repo(repo_info: dict) -> str:
         "photo editor", "photocraft", "lightcraft", "filmcraft", "vectorcraft", "effectcraft", "designcraft",
         "soundcraft", "artcraft", "blender", "gallery-dl", "youtube-to-markdown", "pipecat",
         "background-removal", "super-resolution", "image-restoration", "rembg", "web-audio",
+        "pixel-art", "vfx",
     ]):
         return "creative-multimodal-ai"
 
