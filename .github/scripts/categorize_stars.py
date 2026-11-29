@@ -235,6 +235,7 @@ OVERRIDES: dict[str, str] = {
     "huilang-me/CF-Server-Monitor": "devops-cloud-self-hosted",
     "screenpipe/screenpipe": "ai-agents-coding-assistants",
     "wici-ai/inferssd": "llms-local-inference-rag",
+    "Tonejs/Tone.js": "creative-multimodal-ai",
 }
 
 
@@ -419,7 +420,7 @@ def classify_repo(repo_info: dict) -> str:
         "lottie", "gsap", "explainer", "comfyui", "veo", "seedance", "sora", "opentoonz", "photogimp",
         "photo editor", "photocraft", "lightcraft", "filmcraft", "vectorcraft", "effectcraft", "designcraft",
         "soundcraft", "artcraft", "blender", "gallery-dl", "youtube-to-markdown", "pipecat",
-        "background-removal", "super-resolution", "image-restoration", "rembg",
+        "background-removal", "super-resolution", "image-restoration", "rembg", "web-audio",
     ]):
         return "creative-multimodal-ai"
 
