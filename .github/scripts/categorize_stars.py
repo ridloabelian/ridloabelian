@@ -512,6 +512,7 @@ def classify_repo(repo_info: dict) -> str:
         "motion design", "motion graphics", "remotion", "hyperframes", "lottie", "gsap", "explainer",
         "veo", "seedance", "sora", "opentoonz", "lightcraft", "filmcraft", "effectcraft",
         "blender", "godot", "3d-engine", "3d-modeling", "pixel-art", "vfx", "compositing",
+        "game-engine", "game-development",
     ]):
         return "motion-graphics-video-3d"
 
