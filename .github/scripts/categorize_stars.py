@@ -516,7 +516,8 @@ def classify_repo(repo_info: dict) -> str:
     if any(k in blob for k in [
         "trading", "trader", "stock-market", "stocks", "ihsg", "fintech", "crypto", "defi",
         "bitcoin", "quant", "quantitative", "backtesting", "hedge-fund", "hedgefund", "hedge fund",
-        "tradingview", "financial-markets",
+        "tradingview", "financial-markets", "market-data", "market data", "stock-data",
+        "financial-data", "yahoo-finance", "robo-advisor", "fingpt",
     ]) or re.search(r"\bidx\b", blob):
         return "quant-trading-markets-web3"
 
@@ -567,7 +568,10 @@ def classify_repo(repo_info: dict) -> str:
     ]) or "janhq/jan" in full_lower or re.search(r"\b(?:rag|jev|rig)\b", blob):
         return "llms-local-inference-rag"
 
-    if any(k in blob for k in ["pandas", "statistics", "mathematical", "machine-learning", "data-science"]):
+    if any(k in blob for k in [
+        "pandas", "statistics", "mathematical", "machine-learning", "data-science",
+        "reinforcement-learning", "reinforcement learning", "deep-reinforcement-learning",
+    ]):
         return "data-science-ml-foundations"
 
     if any(k in blob for k in [
