@@ -307,6 +307,7 @@ OVERRIDES: dict[str, str] = {
     "techjanitor/botmaker": "mcp-servers-agent-skills",
     "vibe-motion/skills": "motion-graphics-video-3d",
     "pyang5166/gbro-collage-broll": "motion-graphics-video-3d",
+    "lipku/LiveTalking": "creative-multimodal-ai",
 }
 
 
