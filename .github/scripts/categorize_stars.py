@@ -479,6 +479,7 @@ def classify_repo(repo_info: dict) -> str:
         "disassembly", "binary-analysis", "binary analysis", "hex-editor", "hex editor",
         "malware-analysis", "ghidra", "radare2", "rizin", "x64dbg", "apktool", "jadx",
         "imhex", "dnspy", "ilspy", "ida-pro", "frida", "raddebugger",
+        "binary ninja", "binary-ninja", "binary_ninja",
     ]):
         return "reverse-engineering-binary-analysis"
 
