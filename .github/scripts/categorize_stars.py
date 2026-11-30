@@ -574,6 +574,7 @@ def classify_repo(repo_info: dict) -> str:
         "threejs", "three.js", "react-three", "design-system", "astryx", "magicui", "fumadocs",
         "headless-cms", "directus", "payload", "saas-boilerplate", "open-saas", "react-email",
         "onlook", "dyad", "m3e-canvas", "anime", "scroll-craft", "copilotkit",
+        "react-bits", "component-library", "components-react", "css-animations",
     ]) or "motiondivision/motion" in full_lower:
         return "modern-web-dev-ui-design"
 
