@@ -308,6 +308,7 @@ OVERRIDES: dict[str, str] = {
     "vibe-motion/skills": "motion-graphics-video-3d",
     "pyang5166/gbro-collage-broll": "motion-graphics-video-3d",
     "lipku/LiveTalking": "creative-multimodal-ai",
+    "google/magika": "reverse-engineering-binary-analysis",
 }
 
 
@@ -483,6 +484,7 @@ def classify_repo(repo_info: dict) -> str:
         "malware-analysis", "ghidra", "radare2", "rizin", "x64dbg", "apktool", "jadx",
         "imhex", "dnspy", "ilspy", "ida-pro", "frida", "raddebugger",
         "binary ninja", "binary-ninja", "binary_ninja",
+        "hexdump", "binary formats", "binary-format", "cyberchef",
     ]):
         return "reverse-engineering-binary-analysis"
 
@@ -510,7 +512,7 @@ def classify_repo(repo_info: dict) -> str:
 
     if any(k in blob for k in [
         "video", "short-drama", "film", "ffmpeg", "subtitle", "motion-design", "motion-graphics",
-        "motion design", "motion graphics", "remotion", "hyperframes", "lottie", "gsap", "explainer",
+        "motion design", "motion graphics", "remotion", "manim", "hyperframes", "lottie", "gsap", "explainer",
         "veo", "seedance", "sora", "opentoonz", "lightcraft", "filmcraft", "effectcraft",
         "blender", "godot", "3d-engine", "3d-modeling", "pixel-art", "vfx", "compositing",
         "game-engine", "game-development",
