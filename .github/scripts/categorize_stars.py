@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Categorize uncategorized GitHub starred repositories into ridloabelian's 12 Star Lists."""
+"""Categorize uncategorized GitHub starred repositories into ridloabelian's 16 Star Lists."""
 
 from __future__ import annotations
 
@@ -19,11 +19,15 @@ USER_AGENT = "ridloabelian-star-categorizer/1.0"
 BATCH_SIZE = 25
 
 LIST_DESCRIPTIONS: dict[str, str] = {
-    "ai-agents-coding-assistants": "Agentic coding, Antigravity, Claude Code, Gemini CLI, MCP servers, multi-agent harnesses (LobeHub, Gastown, Eigent) & skill registries",
+    "ai-agents-coding-assistants": "Agentic coding CLIs (Antigravity, Claude Code, Gemini CLI, OpenCode), multi-agent harnesses (ADK, A2A, Gastown, AutoSwarm) & autonomous runtimes",
+    "mcp-servers-agent-skills": "Model Context Protocol (MCP) servers, reusable engineering & UI design skills (agent-skills, stitch-skills, unslop), & system prompt libraries",
     "llms-local-inference-rag": "Local LLM engines (llama.cpp, MLX, Ollama, OpenVINO), Jev/System-1 decision models, AI gateways & vector/graph RAG",
-    "creative-multimodal-ai": "AI video & motion graphics (Remotion, Motion Canvas, Manim, HyperFrames), Whisper/TTS dubbing, Blender/Godot 3D & pure-Rust creative apps",
-    "business-fintech-career": "Quant & IDX/crypto trading bots, open-source CRM/billing/ERP (Odoo, Twenty, Hyperswitch), WhatsApp Cloud & career ops",
-    "cybersecurity-osint-red-team": "Autonomous pentesting & bug-hunting agents, reverse engineering (REA, Ghidra, Frida, radare2), AI security scanners, OSINT engines & red-team payloads",
+    "creative-multimodal-ai": "Whisper/TTS dubbing, Web Audio & music synthesis (Tone.js, librosa), ComfyUI diffusion, image restoration (Real-ESRGAN, rembg) & creative studios",
+    "motion-graphics-video-3d": "Code-driven video & motion studios (Remotion, HyperFrames, Manim, Motion Canvas, GSAP, Lottie, FFmpeg, EffectCraft) & Blender/Godot 3D engines",
+    "business-fintech-career": "Open-source ERP, CRM & billing SaaS (Odoo, Twenty, Hyperswitch, Lago, Documenso, AFFiNE), WhatsApp Cloud API, paid-media ops & career tools",
+    "quant-trading-markets-web3": "Algorithmic & agentic trading engines (Freqtrade, NautilusTrader, Kronos), IDX/stock & macro intelligence, TradingView APIs & Bitcoin/DeFi",
+    "cybersecurity-osint-red-team": "Autonomous pentesting & bug-hunting agents, AI code/skill security scanners (Mantis, SkillSpector), OSINT engines, Nuclei & red-team payloads",
+    "reverse-engineering-binary-analysis": "Agentic reverse engineering (REA, GhidraMCP, ida-pro-mcp), decompilers & debuggers (Ghidra, Frida, radare2, rizin, x64dbg, ImHex, jadx, angr)",
     "devops-cloud-self-hosted": "Cloudflare Workers/D1/R2 edge apps, Docker & PaaS (Dokploy, Arcane), observability, mail servers & self-hosted homelabs",
     "awesome-lists-resources": "Curated developer directories, engineering roadmaps, system design handbooks, free LLM/cloud tiers & open-source books",
     "automation-bots-growth": "AI browser automation (Skyvern, Stagehand, Playwright), multi-channel publishing, growth/ads intelligence & web scrapers",
@@ -34,7 +38,7 @@ LIST_DESCRIPTIONS: dict[str, str] = {
 }
 
 OVERRIDES: dict[str, str] = {
-    "EnriqueKhai/JaneStreetETC22": "business-fintech-career",
+    "EnriqueKhai/JaneStreetETC22": "quant-trading-markets-web3",
     "Aran404/SpotAPI": "automation-bots-growth",
     "ViceVerse-cz/Serein": "os-utilities-macos-mobile",
     "Tracer-Cloud/opensre": "devops-cloud-self-hosted",
@@ -43,7 +47,7 @@ OVERRIDES: dict[str, str] = {
     "hieunc229/mailflare": "devops-cloud-self-hosted",
     "gylive/google-ultra": "automation-bots-growth",
     "mmdoctor/google-pro-helper": "automation-bots-growth",
-    "tradingview/lightweight-charts": "business-fintech-career",
+    "tradingview/lightweight-charts": "quant-trading-markets-web3",
     "hrydgard/ppsspp": "os-utilities-macos-mobile",
     "gmkurtzer/ginux": "os-utilities-macos-mobile",
     "nodejs/node": "devtools-cli-terminal",
@@ -52,8 +56,8 @@ OVERRIDES: dict[str, str] = {
     "anefzaoui/misterdownloadmanager": "os-utilities-macos-mobile",
     "remoteintech/remote-jobs": "business-fintech-career",
     "Jakeschincariol/founder-skill": "business-fintech-career",
-    "siddharthvaddem/openscreen": "creative-multimodal-ai",
-    "CapSoftware/Cap": "creative-multimodal-ai",
+    "siddharthvaddem/openscreen": "motion-graphics-video-3d",
+    "CapSoftware/Cap": "motion-graphics-video-3d",
     "InukaAsith/TwinDesk": "os-utilities-macos-mobile",
     "getfider/fider": "business-fintech-career",
     "freescout-help-desk/freescout": "business-fintech-career",
@@ -77,22 +81,22 @@ OVERRIDES: dict[str, str] = {
     "twentyhq/twenty": "business-fintech-career",
     "net-merge/net-merge": "os-utilities-macos-mobile",
     "lbjlaq/Antigravity-Manager": "ai-agents-coding-assistants",
-    "TaobotX11/nusacoin": "business-fintech-career",
-    "bitcoin/bitcoin": "business-fintech-career",
+    "TaobotX11/nusacoin": "quant-trading-markets-web3",
+    "bitcoin/bitcoin": "quant-trading-markets-web3",
     "raymondchins/Bridgeplay": "os-utilities-macos-mobile",
     "pierpaolo28/Awesome-FDE-Roadmap": "awesome-lists-resources",
-    "Jakeschincariol/day-trader-skill": "business-fintech-career",
+    "Jakeschincariol/day-trader-skill": "quant-trading-markets-web3",
     "raymondchins/tokengratis-id": "awesome-lists-resources",
-    "shiyu-coder/Kronos": "business-fintech-career",
-    "0xrsydn/idx-cli": "business-fintech-career",
+    "shiyu-coder/Kronos": "quant-trading-markets-web3",
+    "0xrsydn/idx-cli": "quant-trading-markets-web3",
     "google-research/harness2": "ai-agents-coding-assistants",
     "12britz/awesome-free-models": "awesome-lists-resources",
     "nejib1/Free-LLM": "awesome-lists-resources",
     "open-free-llm-api/awesome-freellm-apis": "awesome-lists-resources",
     "iamlukethedev/Claw3D": "modern-web-dev-ui-design",
-    "freqtrade/freqtrade": "business-fintech-career",
-    "hugoguerrap/crypto-claude-desk": "business-fintech-career",
-    "coinpaprika/dexpaprika-mcp": "business-fintech-career",
+    "freqtrade/freqtrade": "quant-trading-markets-web3",
+    "hugoguerrap/crypto-claude-desk": "quant-trading-markets-web3",
+    "coinpaprika/dexpaprika-mcp": "quant-trading-markets-web3",
     "hirotomasato/dramsi": "creative-multimodal-ai",
     "hirotomasato/openlab": "automation-bots-growth",
     "hirotomasato/qoder-creator": "automation-bots-growth",
@@ -116,17 +120,17 @@ OVERRIDES: dict[str, str] = {
     "storytold/wordcraft": "os-utilities-macos-mobile",
     "storytold/pdfcraft": "os-utilities-macos-mobile",
     "storytold/deckcraft": "creative-multimodal-ai",
-    "storytold/cadcraft": "creative-multimodal-ai",
+    "storytold/cadcraft": "motion-graphics-video-3d",
     "rvdleun/onoffice": "modern-web-dev-ui-design",
     "mrzh7/scam-with-your-friends-web": "modern-web-dev-ui-design",
-    "NandhaKishorM/vegaml": "data-science-ml-foundations",
-    "robbietilton/Compositor": "creative-multimodal-ai",
+    "NandhaKishorM/vegaml": "llms-local-inference-rag",
+    "robbietilton/Compositor": "motion-graphics-video-3d",
     "wuzzstoreservice/muse-proxy": "llms-local-inference-rag",
-    "Mathieu2301/TradingView-API": "business-fintech-career",
-    "amirsohail100/Market-Economic-Predictor-App": "business-fintech-career",
-    "snowfluke/sentimeter": "business-fintech-career",
-    "snowfluke/paperium": "business-fintech-career",
-    "NeaByteLab/IDX-API": "business-fintech-career",
+    "Mathieu2301/TradingView-API": "quant-trading-markets-web3",
+    "amirsohail100/Market-Economic-Predictor-App": "quant-trading-markets-web3",
+    "snowfluke/sentimeter": "quant-trading-markets-web3",
+    "snowfluke/paperium": "quant-trading-markets-web3",
+    "NeaByteLab/IDX-API": "quant-trading-markets-web3",
     "FutureisinPast/antigravity-conversation-fix": "ai-agents-coding-assistants",
     "fulldiagnose/antigravity-fixer": "ai-agents-coding-assistants",
     "gokapso/whatsapp-spend-tracker": "business-fintech-career",
@@ -148,10 +152,10 @@ OVERRIDES: dict[str, str] = {
     "vinnylarouge/jevlike": "llms-local-inference-rag",
     "pablostanley/yoinks": "creative-multimodal-ai",
     "ashemag/human-atlas": "modern-web-dev-ui-design",
-    "anthropics/financial-services": "business-fintech-career",
+    "anthropics/financial-services": "quant-trading-markets-web3",
     "paperless-ngx/paperless-ngx": "devops-cloud-self-hosted",
     "higgsfield-ai/higgsfield": "data-science-ml-foundations",
-    "Open-Dev-Society/OpenStock": "business-fintech-career",
+    "Open-Dev-Society/OpenStock": "quant-trading-markets-web3",
     "melgarafael/DeskcommCRM": "business-fintech-career",
     "rafiindistira/Atria-bot": "automation-bots-growth",
     "zahirnurdin1/atriagen": "automation-bots-growth",
@@ -167,8 +171,8 @@ OVERRIDES: dict[str, str] = {
     "calcom/cal.diy": "business-fintech-career",
     "papermark/papermark": "business-fintech-career",
     "reactive-resume/reactive-resume": "business-fintech-career",
-    "ZhuLinsen/daily_stock_analysis": "business-fintech-career",
-    "virattt/ai-hedge-fund": "business-fintech-career",
+    "ZhuLinsen/daily_stock_analysis": "quant-trading-markets-web3",
+    "virattt/ai-hedge-fund": "quant-trading-markets-web3",
     "Suwayomi/Suwayomi-Server": "os-utilities-macos-mobile",
     "imputnet/cobalt": "creative-multimodal-ai",
     "iptv-org/iptv": "awesome-lists-resources",
@@ -178,20 +182,20 @@ OVERRIDES: dict[str, str] = {
     "cporter202/apis-that-find-your-next-clients": "awesome-lists-resources",
     "Anil-matcha/awesome-muse-connectors": "awesome-lists-resources",
     "frankxai/awesome-motion-design-agent-skills": "awesome-lists-resources",
-    "reacher-z/Awesome-REA": "cybersecurity-osint-red-team",
-    "aicodeking/leanrea": "cybersecurity-osint-red-team",
-    "morluto/rea": "cybersecurity-osint-red-team",
-    "LaurieWired/GhidraMCP": "cybersecurity-osint-red-team",
-    "MG1937/ASC": "cybersecurity-osint-red-team",
+    "reacher-z/Awesome-REA": "reverse-engineering-binary-analysis",
+    "aicodeking/leanrea": "reverse-engineering-binary-analysis",
+    "morluto/rea": "reverse-engineering-binary-analysis",
+    "LaurieWired/GhidraMCP": "reverse-engineering-binary-analysis",
+    "MG1937/ASC": "reverse-engineering-binary-analysis",
     "openRin/Rin": "devops-cloud-self-hosted",
     "miantiao-me/Sink": "devops-cloud-self-hosted",
-    "modelcontextprotocol/servers": "ai-agents-coding-assistants",
-    "godotengine/godot": "creative-multimodal-ai",
+    "modelcontextprotocol/servers": "mcp-servers-agent-skills",
+    "godotengine/godot": "motion-graphics-video-3d",
     "konvajs/konva": "modern-web-dev-ui-design",
-    "ManimCommunity/manim": "creative-multimodal-ai",
-    "motion-canvas/motion-canvas": "creative-multimodal-ai",
+    "ManimCommunity/manim": "motion-graphics-video-3d",
+    "motion-canvas/motion-canvas": "motion-graphics-video-3d",
     "google-gemini/gemini-fullstack-langgraph-quickstart": "ai-agents-coding-assistants",
-    "google-gemini/gemini-skills": "ai-agents-coding-assistants",
+    "google-gemini/gemini-skills": "mcp-servers-agent-skills",
     "google-gemini/gemini-cli": "ai-agents-coding-assistants",
     "melroy89/baremetal-os": "os-utilities-macos-mobile",
     "alesha-pro/llm.asm": "llms-local-inference-rag",
@@ -201,7 +205,7 @@ OVERRIDES: dict[str, str] = {
     "Ebony-Vinyl/dsh-our-free-model": "llms-local-inference-rag",
     "crhywun/g1-acq": "automation-bots-growth",
     "duwqijlk/muse-protocol": "automation-bots-growth",
-    "ancisaltylayty/2d-in-3d-animation-agent": "creative-multimodal-ai",
+    "ancisaltylayty/2d-in-3d-animation-agent": "motion-graphics-video-3d",
     "havenicec/google-qr-sms-helper": "automation-bots-growth",
     "fleetbase/fleetbase": "business-fintech-career",
     "omnara-ai/omnara": "ai-agents-coding-assistants",
@@ -212,23 +216,23 @@ OVERRIDES: dict[str, str] = {
     "Orkas-AI/Orkas": "ai-agents-coding-assistants",
     "manaflow-ai/cmux": "devtools-cli-terminal",
     "plastic-labs/honcho": "llms-local-inference-rag",
-    "NationalSecurityAgency/ghidra": "cybersecurity-osint-red-team",
-    "mrexodia/ida-pro-mcp": "cybersecurity-osint-red-team",
-    "skylot/jadx": "cybersecurity-osint-red-team",
-    "iBotPeaches/Apktool": "cybersecurity-osint-red-team",
-    "frida/frida": "cybersecurity-osint-red-team",
-    "icsharpcode/ILSpy": "cybersecurity-osint-red-team",
-    "radareorg/radare2": "cybersecurity-osint-red-team",
-    "x64dbg/x64dbg": "cybersecurity-osint-red-team",
-    "WerWolv/ImHex": "cybersecurity-osint-red-team",
-    "angr/angr": "cybersecurity-osint-red-team",
-    "dnSpyEx/dnSpy": "cybersecurity-osint-red-team",
-    "rizinorg/rizin": "cybersecurity-osint-red-team",
-    "EpicGames/raddebugger": "cybersecurity-osint-red-team",
-    "zhuyansen/awesome-ai-reverse-engineering": "cybersecurity-osint-red-team",
-    "morluto/awesome-reverse-engineering": "cybersecurity-osint-red-team",
+    "NationalSecurityAgency/ghidra": "reverse-engineering-binary-analysis",
+    "mrexodia/ida-pro-mcp": "reverse-engineering-binary-analysis",
+    "skylot/jadx": "reverse-engineering-binary-analysis",
+    "iBotPeaches/Apktool": "reverse-engineering-binary-analysis",
+    "frida/frida": "reverse-engineering-binary-analysis",
+    "icsharpcode/ILSpy": "reverse-engineering-binary-analysis",
+    "radareorg/radare2": "reverse-engineering-binary-analysis",
+    "x64dbg/x64dbg": "reverse-engineering-binary-analysis",
+    "WerWolv/ImHex": "reverse-engineering-binary-analysis",
+    "angr/angr": "reverse-engineering-binary-analysis",
+    "dnSpyEx/dnSpy": "reverse-engineering-binary-analysis",
+    "rizinorg/rizin": "reverse-engineering-binary-analysis",
+    "EpicGames/raddebugger": "reverse-engineering-binary-analysis",
+    "zhuyansen/awesome-ai-reverse-engineering": "reverse-engineering-binary-analysis",
+    "morluto/awesome-reverse-engineering": "reverse-engineering-binary-analysis",
     "TkgJamuKeliling/bulk-key-harvester": "automation-bots-growth",
-    "xikhar/papercraft": "creative-multimodal-ai",
+    "xikhar/papercraft": "motion-graphics-video-3d",
     "danielgatis/rembg": "creative-multimodal-ai",
     "crmne/zapfast": "os-utilities-macos-mobile",
     "lucasapolinarioo/zapfast-plus": "os-utilities-macos-mobile",
@@ -236,13 +240,71 @@ OVERRIDES: dict[str, str] = {
     "screenpipe/screenpipe": "ai-agents-coding-assistants",
     "wici-ai/inferssd": "llms-local-inference-rag",
     "Tonejs/Tone.js": "creative-multimodal-ai",
-    "patch-gg/pixelfx": "creative-multimodal-ai",
+    "patch-gg/pixelfx": "motion-graphics-video-3d",
     "yihui-dev/awesome-opus5-5-videos": "awesome-lists-resources",
     "huytieu/COG-second-brain": "ai-agents-coding-assistants",
     "Alchemist0823/three.quarks": "modern-web-dev-ui-design",
     "WordPress/openverse": "creative-multimodal-ai",
     "librosa/librosa": "creative-multimodal-ai",
     "edison-land/paragravity": "ai-agents-coding-assistants",
+    "public-apis/public-apis": "awesome-lists-resources",
+    "openwrt/openwrt": "devops-cloud-self-hosted",
+    "Lakr233/vphone-cli": "os-utilities-macos-mobile",
+    "AprilNEA/OpenLogi": "os-utilities-macos-mobile",
+    "Raphire/Win11Debloat": "os-utilities-macos-mobile",
+    "massgravel/Microsoft-Activation-Scripts": "os-utilities-macos-mobile",
+    "ovexro/dockpanel": "devops-cloud-self-hosted",
+    "Osmantic/ODS": "llms-local-inference-rag",
+    "zakirkun/deep-eye": "llms-local-inference-rag",
+    "trefeon/agentrouter-spoof-proxy": "llms-local-inference-rag",
+    "Atlas-OS/Atlas": "os-utilities-macos-mobile",
+    "majd/ipatool": "os-utilities-macos-mobile",
+    "affaan-m/ECC": "ai-agents-coding-assistants",
+    "mvanhorn/last30days-skill": "mcp-servers-agent-skills",
+    "moeru-ai/airi": "creative-multimodal-ai",
+    "JCodesMore/ai-website-cloner-template": "modern-web-dev-ui-design",
+    "Kaliiiiiiiiii-Vinyzu/patchright": "automation-bots-growth",
+    "CloakHQ/CloakBrowser": "automation-bots-growth",
+    "jo-inc/camofox-browser": "automation-bots-growth",
+    "h4ckf0r0day/obscura": "automation-bots-growth",
+    "donutbrowser/donutbrowser": "automation-bots-growth",
+    "pinchtab/pinchtab": "automation-bots-growth",
+    "QuantumNous/new-api": "llms-local-inference-rag",
+    "trefeon/freebucks-proxy": "llms-local-inference-rag",
+    "langchain-ai/langgraph": "ai-agents-coding-assistants",
+    "MervinPraison/PraisonAI": "ai-agents-coding-assistants",
+    "openinterpreter/openinterpreter": "ai-agents-coding-assistants",
+    "lsdefine/GenericAgent": "ai-agents-coding-assistants",
+    "holaboss-ai/holaOS": "ai-agents-coding-assistants",
+    "Aryan-Pardeshi/hermes-antigravity-provider": "ai-agents-coding-assistants",
+    "elder-plinius/CL4R1T4S": "mcp-servers-agent-skills",
+    "x1xhlol/system-prompts-and-models-of-ai-tools": "mcp-servers-agent-skills",
+    "obra/superpowers": "mcp-servers-agent-skills",
+    "oss-invisible/playwright_mcp": "mcp-servers-agent-skills",
+    "vnstock-hq/antigravity-cli-telegram": "automation-bots-growth",
+    "dgtlmoon/changedetection.io": "automation-bots-growth",
+    "omkarcloud/google-maps-scraper": "automation-bots-growth",
+    "daijro/camoufox": "automation-bots-growth",
+    "browseros-ai/BrowserOS": "automation-bots-growth",
+    "bpmforbusiness/gcp-ai-labs-30-days": "awesome-lists-resources",
+    "Genymobile/scrcpy": "os-utilities-macos-mobile",
+    "immich-app/immich": "devops-cloud-self-hosted",
+    "ahmedkhaleel2004/gitdiagram": "devtools-cli-terminal",
+    "Infinitay/Unlisted-YouTube-Video-Finder": "automation-bots-growth",
+    "thefr0gg/unlisted": "automation-bots-growth",
+    "Wasdubya/x64dbgMCP": "reverse-engineering-binary-analysis",
+    "rossark0/rossark-motion-skill": "motion-graphics-video-3d",
+    "199-biotechnologies/motion-dev-animations-skill": "motion-graphics-video-3d",
+    "pascalorg/editor": "modern-web-dev-ui-design",
+    "vitali87/code-graph-rag": "llms-local-inference-rag",
+    "microsoft/tgrep": "devtools-cli-terminal",
+    "microsoft/playwright-mcp": "mcp-servers-agent-skills",
+    "tw93/Mole": "os-utilities-macos-mobile",
+    "ExTV/Podroid": "os-utilities-macos-mobile",
+    "localsend/localsend": "os-utilities-macos-mobile",
+    "NiazMorshed2007/reanimate": "motion-graphics-video-3d",
+    "HKUDS/Vibe-Trading": "quant-trading-markets-web3",
+    "techjanitor/botmaker": "mcp-servers-agent-skills",
 }
 
 
@@ -402,45 +464,70 @@ def fetch_starred_repos(token: str) -> list[dict]:
 
 
 def classify_repo(repo_info: dict) -> str:
-    """Deterministically map a repository to one of the 12 Star List slugs."""
+    """Deterministically map a repository to one of the 16 Star List slugs."""
     repo = repo_info["repo"]
     if repo in OVERRIDES:
         return OVERRIDES[repo]
 
-    blob = f"{repo} {' '.join(repo_info['topics'])} {repo_info['desc']}".lower()
+    repo_name = repo.split("/", 1)[1].lower() if "/" in repo else repo.lower()
+    full_lower = repo.lower()
+    topics_set = set(repo_info["topics"])
+    blob = f"{repo_name} {' '.join(repo_info['topics'])} {repo_info['desc']}".lower()
+
+    if any(k in blob for k in [
+        "reverse-engineering", "reverse engineering", "decompiler", "decompile", "disassembler",
+        "disassembly", "binary-analysis", "binary analysis", "hex-editor", "hex editor",
+        "malware-analysis", "ghidra", "radare2", "rizin", "x64dbg", "apktool", "jadx",
+        "imhex", "dnspy", "ilspy", "ida-pro", "frida", "raddebugger",
+    ]):
+        return "reverse-engineering-binary-analysis"
 
     if any(k in blob for k in [
         "pentest", "penetration", "osint", "darkweb", "red-team", "red team", "bug-bounty", "bugbounty",
         "bug hunting", "bughunter", "jailbreak", "vulnerability", "nuclei", "wazuh", "gitleaks",
         "mitmproxy", "port scanner", "rustscan", "rubber ducky", "badusb", "hacking", "ai-cybersecurity",
         "skillspector", "codex-security", "security-audit", "threat modeling", "blue defense", "adversarial-ai",
-        "curl-impersonate", "reverse-engineering", "reverse engineering", "decompiler", "disassembler",
-        "binary-analysis", "binary analysis", "hex-editor", "hex editor", "malware-analysis",
-        "ghidra", "radare2", "x64dbg", "apktool", "imhex", "dnspy", "ilspy", "ida-pro",
+        "curl-impersonate",
     ]):
         return "cybersecurity-osint-red-team"
 
     if any(k in blob for k in [
-        "video", "short-drama", "film", "ffmpeg", "whisper", "tts", "speech-to-text", "text-to-speech",
-        "subtitle", "dubbing", "voice ai", "vibevoice", "voiceover", "sound effects", "sound-design",
-        "motion-design", "motion-graphics", "motion design", "motion graphics", "remotion", "hyperframes",
-        "lottie", "gsap", "explainer", "comfyui", "veo", "seedance", "sora", "opentoonz", "photogimp",
-        "photo editor", "photocraft", "lightcraft", "filmcraft", "vectorcraft", "effectcraft", "designcraft",
-        "soundcraft", "artcraft", "blender", "gallery-dl", "youtube-to-markdown", "pipecat",
+        "whisper", "tts", "speech-to-text", "text-to-speech", "speech-recognition", "dubbing",
+        "voice ai", "vibevoice", "voiceover", "voice-cloning", "sound effects", "sound-design",
+        "comfyui", "stable-diffusion", "photogimp", "photo editor", "photocraft", "vectorcraft",
+        "designcraft", "soundcraft", "artcraft", "gallery-dl", "youtube-to-markdown", "pipecat",
         "background-removal", "super-resolution", "image-restoration", "rembg", "web-audio",
-        "pixel-art", "vfx",
+        "music generation", "live2d", "vtuber",
+    ]) and not any(k in blob for k in [
+        "remotion", "manim", "hyperframes", "motion-graphics", "motion-design",
+        "motion graphics", "motion design", "blender", "godot",
     ]):
         return "creative-multimodal-ai"
 
     if any(k in blob for k in [
-        "trading", "stock", "ihsg", "idx", "fintech", "crypto", "defi", "bitcoin", "billing", "invoice",
-        "accounting", "crm", "odoo", "job-search", "job application", "career", "paid-media", "meta-ads",
-        "facebook-ads", "google-ads", "claude-ads", "marketing-skills", "claude-seo",
+        "video", "short-drama", "film", "ffmpeg", "subtitle", "motion-design", "motion-graphics",
+        "motion design", "motion graphics", "remotion", "hyperframes", "lottie", "gsap", "explainer",
+        "veo", "seedance", "sora", "opentoonz", "lightcraft", "filmcraft", "effectcraft",
+        "blender", "godot", "3d-engine", "3d-modeling", "pixel-art", "vfx", "compositing",
     ]):
+        return "motion-graphics-video-3d"
+
+    if any(k in blob for k in [
+        "trading", "trader", "stock-market", "stocks", "ihsg", "fintech", "crypto", "defi",
+        "bitcoin", "quant", "quantitative", "backtesting", "hedge-fund", "hedgefund", "hedge fund",
+        "tradingview", "financial-markets",
+    ]) or re.search(r"\bidx\b", blob):
+        return "quant-trading-markets-web3"
+
+    if any(k in blob for k in [
+        "billing", "invoice", "accounting", "odoo", "job-search", "job application", "career",
+        "paid-media", "meta-ads", "facebook-ads", "google-ads", "claude-ads", "marketing-skills",
+        "claude-seo",
+    ]) or re.search(r"\bcrm\b", blob):
         return "business-fintech-career"
 
     if re.search(r"\bawesome[- ]", blob) or any(k in blob for k in ["cheat-sheet", "roadmap", "free-programming-books"]):
-        if "agentic-awesome-skills" not in repo:
+        if "agentic-awesome-skills" not in full_lower:
             return "awesome-lists-resources"
 
     if any(k in blob for k in [
@@ -471,12 +558,12 @@ def classify_repo(repo_info: dict) -> str:
 
     if any(k in blob for k in [
         "llama.cpp", "llamacpp", "mlx", "openvino", "gpt4all", "localai", "textgen", "open-webui",
-        "janhq/jan", "exo-explore", "lightrag", "pageindex", "qanything", "vector-search",
+        "exo-explore", "lightrag", "pageindex", "qanything", "vector-search",
         "typed-decision", "typed decision", "decision-model", "decision model", "system-one", "system one",
         "system 1", "llm gateway", "ai gateway", "new-api", "amrouter", "clawrouter", "vertex2openai", "muse2api",
         "gpt4free", "python-genai", "gemini-api", "chat-demo", "mem0", "supermemory", "headroom",
         "docling", "llm_wiki", "libretranslate", "langfuse", "classifier-dev", "opencodex", "n9router",
-    ]) or re.search(r"\b(?:rag|jev|rig)\b", blob):
+    ]) or "janhq/jan" in full_lower or re.search(r"\b(?:rag|jev|rig)\b", blob):
         return "llms-local-inference-rag"
 
     if any(k in blob for k in ["pandas", "statistics", "mathematical", "machine-learning", "data-science"]):
@@ -485,25 +572,44 @@ def classify_repo(repo_info: dict) -> str:
     if any(k in blob for k in [
         "threejs", "three.js", "react-three", "design-system", "astryx", "magicui", "fumadocs",
         "headless-cms", "directus", "payload", "saas-boilerplate", "open-saas", "react-email",
-        "onlook", "dyad", "m3e-canvas", "anime", "scroll-craft", "motiondivision/motion", "copilotkit",
-    ]):
+        "onlook", "dyad", "m3e-canvas", "anime", "scroll-craft", "copilotkit",
+    ]) or "motiondivision/motion" in full_lower:
         return "modern-web-dev-ui-design"
 
-    if any(k in blob for k in [
-        "zed-industries/zed", "tgrep", "dbx", "jsoncrack", "gitdiagram", "openreplay", "coder/coder",
-        "better-auth", "trailbase", "larksuite/cli", "nango",
+    if any(k in full_lower for k in ["zed-industries/zed", "coder/coder", "larksuite/cli"]) or any(k in blob for k in [
+        "tgrep", "dbx", "jsoncrack", "gitdiagram", "openreplay", "better-auth", "trailbase", "nango",
     ]):
         return "devtools-cli-terminal"
+
+    if (
+        any(k in repo_name for k in ["mcp", "skill", "skills", "prompt", "prompts", "cursorrules", "impeccable", "humanizer", "unslop", "hallmark"])
+        or (
+            bool(topics_set & {
+                "mcp", "mcp-server", "mcp-servers", "model-context-protocol", "modelcontextprotocol",
+                "agent-skills", "claude-skills", "claude-skill", "claude-code-skills",
+                "claude-code-plugin", "codex-skills", "system-prompts",
+            })
+            and not any(k in repo_name for k in [
+                "cli", "opencode", "hermes", "antigravity", "claude-code", "gemini-cli",
+                "swarm", "harness", "goose", "openclaw", "paperclip", "ruflo", "squad", "agent",
+            ])
+        )
+        or (
+            bool(re.search(r"\b(?:mcp server|mcp servers|claude skill|claude code skill|agent skill|agent skills|skill pack|leaked system prompts)\b", blob))
+            and not any(k in repo_name for k in ["cli", "opencode", "hermes", "antigravity", "harness"])
+        )
+    ):
+        return "mcp-servers-agent-skills"
 
     if any(k in blob for k in [
         "agent", "claude", "codex", "antigravity", "mcp", "opencode", "hermes", "skill", "aichat",
         "forgecode", "cline", "aider", "autogpt", "langchain", "letta", "khoj", "botmux",
-        "windmill", "treg", "humanizer", "impeccable", "craft-anything", "cua",
+        "windmill", "treg", "craft-anything", "cua",
     ]):
         return "ai-agents-coding-assistants"
 
     lang = repo_info["lang"]
-    if lang in ("Python", "Jupyter Notebook"):
+    if lang == "Jupyter Notebook":
         return "data-science-ml-foundations"
     if lang in ("TypeScript", "JavaScript", "CSS", "HTML", "Svelte", "Vue"):
         return "modern-web-dev-ui-design"
@@ -583,7 +689,7 @@ def main() -> int:
     parser.add_argument(
         "--update-descriptions",
         action="store_true",
-        help="Update descriptions on the 12 Star Lists to clean English summaries.",
+        help="Update descriptions on the 16 Star Lists to clean English summaries.",
     )
     args = parser.parse_args()
 
@@ -607,7 +713,7 @@ def main() -> int:
     for slug in sorted(lists_by_slug, key=lambda s: -(lists_by_slug[s]["totalCount"] + additions_by_slug[s])):
         existing = lists_by_slug[slug]["totalCount"]
         added = additions_by_slug[slug]
-        print(f"  {slug:32s} {existing:3d} + {added:3d} = {existing + added:3d}")
+        print(f"  {slug:36s} {existing:3d} + {added:3d} = {existing + added:3d}")
 
     if not args.apply and not args.update_descriptions:
         print("Dry-run complete (no mutations performed).")
