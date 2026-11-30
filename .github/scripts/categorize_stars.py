@@ -242,6 +242,7 @@ OVERRIDES: dict[str, str] = {
     "Alchemist0823/three.quarks": "modern-web-dev-ui-design",
     "WordPress/openverse": "creative-multimodal-ai",
     "librosa/librosa": "creative-multimodal-ai",
+    "edison-land/paragravity": "ai-agents-coding-assistants",
 }
 
 
