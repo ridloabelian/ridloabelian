@@ -239,6 +239,9 @@ OVERRIDES: dict[str, str] = {
     "patch-gg/pixelfx": "creative-multimodal-ai",
     "yihui-dev/awesome-opus5-5-videos": "awesome-lists-resources",
     "huytieu/COG-second-brain": "ai-agents-coding-assistants",
+    "Alchemist0823/three.quarks": "modern-web-dev-ui-design",
+    "WordPress/openverse": "creative-multimodal-ai",
+    "librosa/librosa": "creative-multimodal-ai",
 }
 
 
