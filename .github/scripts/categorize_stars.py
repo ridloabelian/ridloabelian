@@ -305,6 +305,8 @@ OVERRIDES: dict[str, str] = {
     "NiazMorshed2007/reanimate": "motion-graphics-video-3d",
     "HKUDS/Vibe-Trading": "quant-trading-markets-web3",
     "techjanitor/botmaker": "mcp-servers-agent-skills",
+    "vibe-motion/skills": "motion-graphics-video-3d",
+    "pyang5166/gbro-collage-broll": "motion-graphics-video-3d",
 }
 
 
