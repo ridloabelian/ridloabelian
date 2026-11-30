@@ -577,6 +577,7 @@ def classify_repo(repo_info: dict) -> str:
     if any(k in blob for k in [
         "pandas", "statistics", "mathematical", "machine-learning", "data-science",
         "reinforcement-learning", "reinforcement learning", "deep-reinforcement-learning",
+        "graph-theory", "graph-algorithms", "complex-networks",
     ]):
         return "data-science-ml-foundations"
 
