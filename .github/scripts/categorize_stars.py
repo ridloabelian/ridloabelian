@@ -238,6 +238,7 @@ OVERRIDES: dict[str, str] = {
     "Tonejs/Tone.js": "creative-multimodal-ai",
     "patch-gg/pixelfx": "creative-multimodal-ai",
     "yihui-dev/awesome-opus5-5-videos": "awesome-lists-resources",
+    "huytieu/COG-second-brain": "ai-agents-coding-assistants",
 }
 
 
