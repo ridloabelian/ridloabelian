@@ -309,6 +309,7 @@ OVERRIDES: dict[str, str] = {
     "pyang5166/gbro-collage-broll": "motion-graphics-video-3d",
     "lipku/LiveTalking": "creative-multimodal-ai",
     "google/magika": "reverse-engineering-binary-analysis",
+    "egoist/mygo": "devtools-cli-terminal",
 }
 
 
@@ -618,6 +619,7 @@ def classify_repo(repo_info: dict) -> str:
         "agent", "claude", "codex", "antigravity", "mcp", "opencode", "hermes", "skill", "aichat",
         "forgecode", "cline", "aider", "autogpt", "langchain", "letta", "khoj", "botmux",
         "windmill", "treg", "craft-anything", "cua",
+        "coding assistant", "coding-assistants", "spec-driven-development",
     ]):
         return "ai-agents-coding-assistants"
 
