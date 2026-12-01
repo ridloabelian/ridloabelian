@@ -312,6 +312,9 @@ OVERRIDES: dict[str, str] = {
     "egoist/mygo": "devtools-cli-terminal",
     "alesha-pro/inference-optimization-playbook": "llms-local-inference-rag",
     "alesha-pro/agents-best-practices": "mcp-servers-agent-skills",
+    "firecrawl/firecrawl-mcp-server": "mcp-servers-agent-skills",
+    "google/mcp-security": "cybersecurity-osint-red-team",
+    "gemini-cli-extensions/workspace": "mcp-servers-agent-skills",
 }
 
 
