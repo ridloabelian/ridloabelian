@@ -310,6 +310,8 @@ OVERRIDES: dict[str, str] = {
     "lipku/LiveTalking": "creative-multimodal-ai",
     "google/magika": "reverse-engineering-binary-analysis",
     "egoist/mygo": "devtools-cli-terminal",
+    "alesha-pro/inference-optimization-playbook": "llms-local-inference-rag",
+    "alesha-pro/agents-best-practices": "mcp-servers-agent-skills",
 }
 
 
