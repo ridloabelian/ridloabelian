@@ -317,6 +317,7 @@ OVERRIDES: dict[str, str] = {
     "gemini-cli-extensions/workspace": "mcp-servers-agent-skills",
     "LangerSword/hermes-igni": "ai-agents-coding-assistants",
     "gary23w/f-ck_data_brokers": "cybersecurity-osint-red-team",
+    "promptfoo/promptfoo": "llms-local-inference-rag",
 }
 
 
@@ -542,7 +543,7 @@ def classify_repo(repo_info: dict) -> str:
     ]) or re.search(r"\bcrm\b", blob):
         return "business-fintech-career"
 
-    if re.search(r"\bawesome[- ]", blob) or any(k in blob for k in ["cheat-sheet", "roadmap", "free-programming-books"]):
+    if re.search(r"\bawesome[- ]", blob) or any(k in blob for k in ["cheat-sheet", "roadmap", "free-programming-books", "a curated list of"]):
         if "agentic-awesome-skills" not in full_lower:
             return "awesome-lists-resources"
 
@@ -577,7 +578,7 @@ def classify_repo(repo_info: dict) -> str:
         "exo-explore", "lightrag", "pageindex", "qanything", "vector-search",
         "typed-decision", "typed decision", "decision-model", "decision model", "system-one", "system one",
         "system 1", "llm gateway", "ai gateway", "new-api", "amrouter", "clawrouter", "vertex2openai", "muse2api",
-        "gpt4free", "python-genai", "gemini-api", "chat-demo", "mem0", "supermemory", "headroom",
+        "gpt4free", "python-genai", "js-genai", "gemini-api", "chat-demo", "mem0", "supermemory", "headroom",
         "docling", "llm_wiki", "libretranslate", "langfuse", "classifier-dev", "opencodex", "n9router",
     ]) or "janhq/jan" in full_lower or re.search(r"\b(?:rag|jev|rig)\b", blob):
         return "llms-local-inference-rag"
@@ -592,7 +593,7 @@ def classify_repo(repo_info: dict) -> str:
     if any(k in blob for k in [
         "threejs", "three.js", "react-three", "design-system", "astryx", "magicui", "fumadocs",
         "headless-cms", "directus", "payload", "saas-boilerplate", "open-saas", "react-email",
-        "onlook", "dyad", "m3e-canvas", "anime", "scroll-craft", "copilotkit",
+        "onlook", "dyad", "m3e-canvas", "anime", "scroll-craft", "copilotkit", "generative-ui",
         "react-bits", "component-library", "components-react", "css-animations",
     ]) or "motiondivision/motion" in full_lower:
         return "modern-web-dev-ui-design"
