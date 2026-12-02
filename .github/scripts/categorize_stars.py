@@ -318,6 +318,20 @@ OVERRIDES: dict[str, str] = {
     "LangerSword/hermes-igni": "ai-agents-coding-assistants",
     "gary23w/f-ck_data_brokers": "cybersecurity-osint-red-team",
     "promptfoo/promptfoo": "llms-local-inference-rag",
+    "ctresb/hardware-design-toolkit": "mcp-servers-agent-skills",
+    "Copperpour/Copperpour": "mcp-servers-agent-skills",
+    "antares-io-C/ltspice-llm": "devtools-cli-terminal",
+    "YutingXu/waffle-eda": "devtools-cli-terminal",
+    "tscircuit/tscircuit": "devtools-cli-terminal",
+    "smartworldarafath/Google_Antigravity_Plugins": "mcp-servers-agent-skills",
+    "docker/docker-agent": "ai-agents-coding-assistants",
+    "unbrowse-ai/unbrowse": "automation-bots-growth",
+    "unicodef1wn/grokbot-field-notes": "mcp-servers-agent-skills",
+    "eze-is/web-access": "mcp-servers-agent-skills",
+    "rome-os/rome": "ai-agents-coding-assistants",
+    "b-nnett/grok-bot-0.18-reconstructed": "ai-agents-coding-assistants",
+    "jeremy-prt/bloub": "modern-web-dev-ui-design",
+    "sam70361/aora-bot": "modern-web-dev-ui-design",
 }
 
 
