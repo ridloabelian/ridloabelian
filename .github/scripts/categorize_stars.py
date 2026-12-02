@@ -315,6 +315,8 @@ OVERRIDES: dict[str, str] = {
     "firecrawl/firecrawl-mcp-server": "mcp-servers-agent-skills",
     "google/mcp-security": "cybersecurity-osint-red-team",
     "gemini-cli-extensions/workspace": "mcp-servers-agent-skills",
+    "LangerSword/hermes-igni": "ai-agents-coding-assistants",
+    "gary23w/f-ck_data_brokers": "cybersecurity-osint-red-team",
 }
 
 
