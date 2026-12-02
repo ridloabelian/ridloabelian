@@ -15,7 +15,7 @@
   </p>
   <p>
     <a href="https://linkedin.com/in/ridloabelian"><img src="https://img.shields.io/badge/LinkedIn-ridloabelian-0a66c2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
-    <a href="https://github.com/ridloabelian?tab=stars"><img src="https://img.shields.io/badge/Star_Lists-16_Lists_%C2%B7_1%2C291%E2%98%85-d97706?style=for-the-badge&logo=github&logoColor=white" alt="Curated Star Lists" /></a>
+    <a href="https://github.com/ridloabelian?tab=stars"><img src="https://img.shields.io/badge/Star_Lists-16_Lists_%C2%B7_1%2C292%E2%98%85-d97706?style=for-the-badge&logo=github&logoColor=white" alt="Curated Star Lists" /></a>
     <a href="cv.md"><img src="https://img.shields.io/badge/CV-View_Resume-6366f1?style=for-the-badge&logo=readme&logoColor=white" alt="CV" /></a>
   </p>
 </div>
@@ -28,7 +28,7 @@
 
 ### ⚡ About & Leadership Pillars
 
-I design and ship production systems across **pure-Rust agent runtimes**, **serverless edge computing**, **digital waqf & Islamic social finance**, and **open-source developer infrastructure**. Based in **Bandung, Indonesia**, my engineering approach pairs rapid end-to-end execution with **halal-first, sharia-compliant** operating principles.
+I design and ship production systems across **Rust & Go agent systems**, **serverless edge computing**, **digital waqf & Islamic knowledge infrastructure**, and **open-source developer tooling**. Based in **Bandung, Indonesia**, my engineering approach pairs rapid end-to-end execution with **halal-first, sharia-compliant** operating principles.
 
 <table>
   <tr>
@@ -56,15 +56,15 @@ Registered Indonesian *Nazhir Wakaf* (`BWI 3.3.00386`) managing productive endow
 #### 🏛️ National Ecosystem
 [![Head of Innovation · ANI](https://img.shields.io/badge/Head_of_Innovation-ANI-0ea5e9?style=flat-square)](https://ani.or.id) [![Contributor · FWP](https://img.shields.io/badge/Contributor-FWP-334155?style=flat-square)](https://fwp.or.id)
 
-Driving the Smart Nazhir Ecosystem 2030, national waqf standards (`PSAK 412/112`, `LSP BWI`), and public ledgers across [`@ANI`](https://github.com/Asosiasi-Nazhir-Indonesia) & [`@WAQF-DAO`](https://github.com/WAQF-DAO).
+Driving the Smart Nazhir Ecosystem 2030, national waqf standards (`PSAK 412/112`, `LSP BWI`), and public ledgers across [`@asosiasinazhir`](https://github.com/asosiasinazhir) & [`@WAQF-DAO`](https://github.com/WAQF-DAO).
 
 </td>
     <td width="50%" valign="top">
 
 #### 🌍 Open Source & Research
-[![Creator & Curator](https://img.shields.io/badge/Creator_%26_Curator-60%2B_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/ridloabelian?tab=repositories)
+[![Creator & Curator](https://img.shields.io/badge/Creator_%26_Curator-70%2B_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/ridloabelian?tab=repositories)
 
-Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, and [16 Star Lists (1,291★)](https://github.com/ridloabelian?tab=stars) for Indonesian builders.
+Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, and [16 Star Lists (1,292★)](https://github.com/ridloabelian?tab=stars) for Indonesian builders.
 
 </td>
   </tr>
@@ -113,6 +113,25 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 [![WebGPU ONNX](https://img.shields.io/badge/WebGPU_ONNX-047857?style=flat-square)](https://github.com/ridloabelian/ghadhul-bashar) [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://ridloabelian.github.io/ghadhul-bashar/)
 
 **100% on-device surgical AI gaze-protection browser extension** (*Ghadhul Bashar*) powered by WebGPU/WASM ONNX inference — delivering zero-flash filtering, zero cloud telemetry, and zero layout breakage.
+
+</td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+
+#### 📜 [dalil-guard](https://github.com/ridloabelian/dalil-guard) & [shamela-engine](https://github.com/ridloabelian/shamela-engine)
+[![Go · Zero-CGO FTS5](https://img.shields.io/badge/Go_%C2%B7_SQLite_FTS5-00add8?style=flat-square&logo=go&logoColor=white)](https://github.com/ridloabelian/dalil-guard) [![MCP · OpenAI Proxy](https://img.shields.io/badge/MCP_%C2%B7_Citation_Firewall-334155?style=flat-square)](https://github.com/ridloabelian/shamela-engine)
+
+**Deterministic Islamic citation firewall & headless Shamela search engine** in single-binary Go + zero-CGO SQLite FTS5, bridging [`fiqh-muashir`](https://github.com/ridloabelian/fiqh-muashir) fatwa corpora & [`turath-graph`](https://github.com/ridloabelian/turath-graph) madhhab lineage.
+
+</td>
+    <td width="50%" valign="top">
+
+#### 🔐 [mcp-ssh-server](https://github.com/ridloabelian/mcp-ssh-server), [rem](https://github.com/ridloabelian/rem) & [edge-pulse](https://github.com/ridloabelian/edge-pulse)
+[![Go · Bash AST](https://img.shields.io/badge/Go_SSH_MCP-00add8?style=flat-square&logo=go&logoColor=white)](https://github.com/ridloabelian/mcp-ssh-server) [![Multi-Edge Ops](https://img.shields.io/badge/Zero--Dep_Edge_Ops-334155?style=flat-square)](https://github.com/ridloabelian/edge-pulse)
+
+**Hardened infra & intelligence tooling**: zero-agent Go SSH/SFTP MCP with Bash AST policy guardrails, zero-key marketing intelligence (`rem`), and multi-edge free-tier HTTP uptime monitoring (`edge-pulse`).
 
 </td>
   </tr>
@@ -210,9 +229,9 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpython%2Cts%2Cjs%2Csolidity%2Cphp%2Cruby%2Cbash%2Creact%2Cnextjs%2Castro%2Ctailwind%2Ctauri%2Cnodejs%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Ccloudflare%2Cgithubactions&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cpython%2Cts%2Cjs%2Csolidity%2Cphp%2Cruby%2Cbash%2Creact%2Cnextjs%2Castro%2Ctailwind%2Ctauri%2Cnodejs%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Ccloudflare%2Cgithubactions&perline=10&theme=light" />
-    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=rust%2Cpython%2Cts%2Cjs%2Csolidity%2Cphp%2Cruby%2Cbash%2Creact%2Cnextjs%2Castro%2Ctailwind%2Ctauri%2Cnodejs%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Ccloudflare%2Cgithubactions&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Cpython%2Cts%2Cjs%2Csolidity%2Cphp%2Cbash%2Creact%2Cnextjs%2Castro%2Ctailwind%2Ctauri%2Cnodejs%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Ccloudflare%2Cgithubactions&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Cpython%2Cts%2Cjs%2Csolidity%2Cphp%2Cbash%2Creact%2Cnextjs%2Castro%2Ctailwind%2Ctauri%2Cnodejs%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Ccloudflare%2Cgithubactions&perline=10&theme=light" />
+    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=rust%2Cgo%2Cpython%2Cts%2Cjs%2Csolidity%2Cphp%2Cbash%2Creact%2Cnextjs%2Castro%2Ctailwind%2Ctauri%2Cnodejs%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Ccloudflare%2Cgithubactions&perline=10&theme=dark" />
   </picture>
 </div>
 
@@ -220,12 +239,12 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 | Domain | Technologies & Stack |
 | :--- | :--- |
-| **🦀 Languages** | `Rust` · `Python` · `TypeScript` · `JavaScript` · `Solidity` · `Pine Script v6` · `PHP` · `Ruby` · `Bash` |
+| **🦀 Languages** | `Rust` · `Go` · `Python` · `TypeScript` · `JavaScript` · `Solidity` · `Pine Script v6` · `PHP` · `Ruby` · `Bash` |
 | **⚙️ Backend & ERP** | `Odoo 18, 19 & 20` (OCA Standard) · `Axum` · `Hono` · `Node.js` · `Serverless Edge` · `REST & GraphQL` |
 | **🖥️ UI, Desktop & TUI** | `React` · `Next.js` · `Astro` · `Tailwind CSS` · `Tauri v2` · `Ratatui` · `WebAssembly` · `Viem` |
-| **🗄️ Data & Search** | `PostgreSQL 17` · `Cloudflare D1, KV, R2 & Queues` · `SQLite (FTS5 / BM25)` · `Drizzle & Prisma` · `Redis` |
+| **🗄️ Data & Search** | `PostgreSQL 17` · `Cloudflare D1, KV, R2 & Queues` · `SQLite (FTS5 / BM25)` · `Parquet` · `Drizzle & Prisma` · `Redis` |
 | **☁️ Edge & DevOps** | `Cloudflare Workers / Pages / Containers` · `Docker Compose` · `Caddy 2` · `Linux VPS` · `GitHub Actions` |
-| **🧠 AI, Quant & Web3** | `Autonomous Agent Runtimes` · `MCP & Agent Guardrails` · `On-Device WebGPU ONNX` · `LLM Gateways` · `Google SAIF` · `Foundry` · `FFmpeg / Whisper / TTS` |
+| **🧠 AI, Quant & Web3** | `Autonomous Agent Runtimes` · `MCP & Citation Guardrails` · `On-Device WebGPU ONNX` · `Multi-Agent Swarms` · `Google SAIF` · `Foundry` · `FFmpeg / Whisper / TTS` |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -256,7 +275,24 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 <br>
 
 <details open>
-<summary><b>🤖 Agentic AI, Edge Infrastructure & MCP Servers</b> · <code>21 systems</code></summary>
+<summary><b>📜 Islamic Knowledge, Jurisprudence & Citation AI</b> · <code>5 systems</code></summary>
+
+*Deterministic citation verification, classical & contemporary fiqh corpora, headless Shamela search, and Quranic learning ecosystems:*
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**dalil-guard**](https://github.com/ridloabelian/dalil-guard) | Deterministic Islamic citation firewall & verifier: single-binary Go, zero-CGO SQLite FTS5, CLI, MCP server, and OpenAI-compatible proxy. | `Go · SQLite FTS5` |
+| [**shamela-engine**](https://github.com/ridloabelian/shamela-engine) | Headless cross-platform Shamela search engine and MCP server built in Go with SQLite FTS5 full-text indexing. | `Go · SQLite FTS5` |
+| [**fiqh-muashir**](https://github.com/ridloabelian/fiqh-muashir) | Open structured contemporary Islamic jurisprudence (fiqh & fatwa) corpus, schema standard, FTS5/Parquet compiler & MCP server bridging DSN-MUI, AAOIFI, IIFA, ZISWAF/PSAK, NU & Muhammadiyah. | `TypeScript · FTS5 / Parquet` |
+| [**turath-graph**](https://github.com/ridloabelian/turath-graph) | Open epistemic knowledge graph for classical Islamic jurisprudence across 4 Sunni *madhahib* (*Matan–Sharh–Hashiyah* lineage, *tarjih* hierarchy, & comparative fiqh). | `TypeScript · Knowledge Graph` |
+| [**quran.uno**](https://quran.uno) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://quran.uno) | Dual-runtime (Cloudflare Workers/DO/D1/R2 & Node 22) trilingual Quran Arena, Dawn Mutabaah habit builder, & WAQF DAO Base L2 Merkle bridge. | `TypeScript · Edge / Base L2` |
+
+</details>
+
+<br>
+
+<details open>
+<summary><b>🤖 Agentic AI, Edge Infrastructure & MCP Servers</b> · <code>26 systems</code></summary>
 
 *Pure-Rust agent runtimes, edge migration engines, WhatsApp/Cloudflare operating systems, and MCP servers:*
 
@@ -268,11 +304,16 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 | [**ghadhul-bashar**](https://github.com/ridloabelian/ghadhul-bashar) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://ridloabelian.github.io/ghadhul-bashar/) | Fast, 100% on-device surgical AI gaze-protection (*Ghadhul Bashar*) browser extension powered by WebGPU/WASM ONNX with zero flash and zero layout breakage. | `TypeScript · WebGPU ONNX` |
 | [**agent-spend-kit**](https://github.com/ridloabelian/agent-spend-kit) | Self-hosted budget controller, single-use virtual-card policy engine, human approval queue, and multi-format receipt reconciliation ledger for autonomous AI agents. | `TypeScript · Agent FinOps` |
 | [**agent-undo**](https://github.com/ridloabelian/agent-undo) | Open-source transactional firewall, MCP proxy, and undo/grace-period safety layer for autonomous AI agents. | `TypeScript · MCP Safety` |
+| [**mcp-ssh-server**](https://github.com/ridloabelian/mcp-ssh-server) | Zero-agent multi-host SSH & SFTP MCP server in Go with Bash AST policy engine, strict `known_hosts`, `ProxyJump`, and secret redaction. | `Go · SSH / MCP` |
+| [**rem**](https://github.com/ridloabelian/rem) | Free-first, hardened Reverse Engineering Marketing toolkit (`CLI + MCP + SKILL.md`) with 10 zero-key collectors, strict evidence contracts, evals & daily canary CI. | `TypeScript · CLI / MCP` |
+| [**edge-pulse**](https://github.com/ridloabelian/edge-pulse) | 100% free-tier multi-edge server & HTTP uptime monitor (Cloudflare Workers/D1, Vercel/Netlify/Deno + Turso, Node 22) with zero runtime deps. | `TypeScript · Multi-Edge` |
+| [**gemini-swarm-skill**](https://github.com/ridloabelian/gemini-swarm-skill) | Clean-room multi-agent swarm orchestration skill for Gemini Skills/Tasks, Claude Code, Gemini CLI & Codex with wave locking, worker memory, git worktrees & offline dashboard. | `Python · Multi-Agent` |
+| [**colab-agent-kit**](https://github.com/ridloabelian/colab-agent-kit) | Agent-ready Google Colab GPU toolkit featuring CLI guardrails, GPU sniping, safety fuse, and 8 workflows (EN & ID docs). | `Python · GPU CLI` |
 | [**day2-audit**](https://github.com/ridloabelian/day2-audit) | Fast offline Day-2 production readiness CLI scanner auditing security, observability, and resilience across AI & web repositories. | `TypeScript · CLI Audit` |
 | [**tabligh-os**](https://github.com/ridloabelian/tabligh-os) | Agentic omnichannel content distribution, repurposing, and human-governed publishing OS combining official APIs with physical approval gates. | `TypeScript · Publishing OS` |
 | [**edge-funnel**](https://github.com/ridloabelian/edge-funnel) | 100% serverless first-party content attribution and D+1/D+3/D+7 same-age cohort analytics engine on Cloudflare Workers + D1. | `TypeScript · Workers + D1` |
 | [**yt-playbook-extractor**](https://github.com/ridloabelian/yt-playbook-extractor) | Multimodal knowledge extractor turning any YouTube creator's videos, external podcasts & Shorts into attributed, timestamped playbooks via Gemini `file_uri`. | `Python · Gemini` |
-| [**awesome-one-person-company**](https://github.com/ridloabelian/awesome-one-person-company) | Living, end-to-end (*Hulu–Hilir*) open-source & agentic AI stack for One-Person Companies, solopreneurs, and indie hackers (auto-verified `<30d` via GitHub Actions + `SKILL.md`). | `Python · Agentic AI` |
+| [**awesome-one-person-company**](https://github.com/ridloabelian/awesome-one-person-company) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://ridlo.id/opc) | Living, end-to-end (*Hulu–Hilir*) open-source & agentic AI stack for One-Person Companies, solopreneurs, and indie hackers (auto-verified `<30d` via GitHub Actions + `SKILL.md`). | `Python · Agentic AI` |
 | [**waqf-framework**](https://github.com/ridloabelian/waqf-framework) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://ridlo.id/waqf-framework) | WAQF Framework: 2D Prophetic Management Cycle (*Wijhah*–*'Azam*–*Qiyam*–*Fahs* × *SAFT*) & agent skills as an open alternative to PDCA/POAC/OKR. | `Agent Skills · Framework` |
 | [**axiomos**](https://github.com/ridloabelian/axiomos) | Open-source First-Principles Work & Company OS featuring 5-minute time blocking, flat-org micro-ERP, and a high-velocity decision engine. | `JavaScript · Company OS` |
 | [**google-flow-mcp-http**](https://github.com/ridloabelian/google-flow-mcp-http) | Plug-and-play remote MCP server for Google Flow (`flow.google.com`) via Chrome CDP, Playwright, and MCP Streamable HTTP. | `TypeScript · MCP` |
@@ -351,7 +392,7 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 ### 🌟 Curated Research & Star Directories
 
-I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,291 Categorized · 1,291 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
+I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,291 Categorized · 1,292 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
 
 | Curated Directory | Repos | Distribution | Scope & Highlights |
 | :--- | :---: | :---: | :--- |
