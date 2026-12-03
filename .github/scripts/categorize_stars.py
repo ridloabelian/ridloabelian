@@ -335,6 +335,11 @@ OVERRIDES: dict[str, str] = {
     "ax-llm/ax": "llms-local-inference-rag",
     "n8n-io/nod": "ai-agents-coding-assistants",
     "bendlang/bend": "devtools-cli-terminal",
+    "elidickinson/afield": "devtools-cli-terminal",
+    "Mz1-rc/mz_automanga": "creative-multimodal-ai",
+    "championswimmer/pi-faster": "ai-agents-coding-assistants",
+    "seira-bot/seira": "ai-agents-coding-assistants",
+    "ZSeven-W/openpencil": "modern-web-dev-ui-design",
 }
 
 
