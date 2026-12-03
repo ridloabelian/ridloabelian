@@ -340,6 +340,9 @@ OVERRIDES: dict[str, str] = {
     "championswimmer/pi-faster": "ai-agents-coding-assistants",
     "seira-bot/seira": "ai-agents-coding-assistants",
     "ZSeven-W/openpencil": "modern-web-dev-ui-design",
+    "Usagi-org/ai-goofish-monitor": "automation-bots-growth",
+    "libracoder/kiri": "devops-cloud-self-hosted",
+    "XiaomingX/ai-money-maker-handbook": "awesome-lists-resources",
 }
 
 
