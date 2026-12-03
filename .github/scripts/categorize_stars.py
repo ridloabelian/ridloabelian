@@ -343,6 +343,11 @@ OVERRIDES: dict[str, str] = {
     "Usagi-org/ai-goofish-monitor": "automation-bots-growth",
     "libracoder/kiri": "devops-cloud-self-hosted",
     "XiaomingX/ai-money-maker-handbook": "awesome-lists-resources",
+    "LearningCircuit/local-deep-research": "llms-local-inference-rag",
+    "black-forest-labs/flux2": "creative-multimodal-ai",
+    "hexgrad/kokoro": "creative-multimodal-ai",
+    "souzatharsis/podcastfy": "creative-multimodal-ai",
+    "langchain-ai/social-media-agent": "automation-bots-growth",
 }
 
 
