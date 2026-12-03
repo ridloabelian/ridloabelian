@@ -333,6 +333,8 @@ OVERRIDES: dict[str, str] = {
     "jeremy-prt/bloub": "modern-web-dev-ui-design",
     "sam70361/aora-bot": "modern-web-dev-ui-design",
     "ax-llm/ax": "llms-local-inference-rag",
+    "n8n-io/nod": "ai-agents-coding-assistants",
+    "bendlang/bend": "devtools-cli-terminal",
 }
 
 
