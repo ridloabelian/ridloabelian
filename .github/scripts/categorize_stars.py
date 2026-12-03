@@ -332,6 +332,7 @@ OVERRIDES: dict[str, str] = {
     "b-nnett/grok-bot-0.18-reconstructed": "ai-agents-coding-assistants",
     "jeremy-prt/bloub": "modern-web-dev-ui-design",
     "sam70361/aora-bot": "modern-web-dev-ui-design",
+    "ax-llm/ax": "llms-local-inference-rag",
 }
 
 
