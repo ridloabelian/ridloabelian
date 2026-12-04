@@ -348,6 +348,8 @@ OVERRIDES: dict[str, str] = {
     "hexgrad/kokoro": "creative-multimodal-ai",
     "souzatharsis/podcastfy": "creative-multimodal-ai",
     "langchain-ai/social-media-agent": "automation-bots-growth",
+    "hacksider/Deep-Live-Cam": "creative-multimodal-ai",
+    "moltis-org/moltis": "ai-agents-coding-assistants",
 }
 
 
