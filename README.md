@@ -15,7 +15,7 @@
   </p>
   <p>
     <a href="https://linkedin.com/in/ridloabelian"><img src="https://img.shields.io/badge/LinkedIn-ridloabelian-0a66c2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
-    <a href="https://github.com/ridloabelian?tab=stars"><img src="https://img.shields.io/badge/Star_Lists-16_Lists_%C2%B7_1%2C350%E2%98%85-d97706?style=for-the-badge&logo=github&logoColor=white" alt="Curated Star Lists" /></a>
+    <a href="https://github.com/ridloabelian?tab=stars"><img src="https://img.shields.io/badge/Star_Lists-16_Lists_%C2%B7_1%2C351%E2%98%85-d97706?style=for-the-badge&logo=github&logoColor=white" alt="Curated Star Lists" /></a>
     <a href="cv.md"><img src="https://img.shields.io/badge/CV-View_Resume-6366f1?style=for-the-badge&logo=readme&logoColor=white" alt="CV" /></a>
   </p>
 </div>
@@ -62,9 +62,9 @@ Driving the Smart Nazhir Ecosystem 2030, national waqf standards (`PSAK 412/112`
     <td width="50%" valign="top">
 
 #### 🌍 Open Source & Research
-[![Creator & Curator](https://img.shields.io/badge/Creator_%26_Curator-70%2B_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/ridloabelian?tab=repositories)
+[![Creator & Curator](https://img.shields.io/badge/Creator_%26_Curator-70%2B_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/ridloabelian?tab=repositories) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-ridloabelian-ffd21e?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/ridloabelian)
 
-Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, and [16 Star Lists (1,350★)](https://github.com/ridloabelian?tab=stars) for Indonesian builders.
+Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, and [16 Star Lists (1,351★)](https://github.com/ridloabelian?tab=stars) for Indonesian builders.
 
 </td>
   </tr>
@@ -82,10 +82,10 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
   <tr>
     <td width="50%" valign="top">
 
-#### 🦀 [saif-agent](https://github.com/ridloabelian/saif-agent)
-[![Pure Rust](https://img.shields.io/badge/Pure_Rust-0f172a?style=flat-square&logo=rust&logoColor=white)](https://github.com/ridloabelian/saif-agent) [![Tauri v2 · WASM](https://img.shields.io/badge/Tauri_v2_%C2%B7_WASM-334155?style=flat-square)](https://github.com/ridloabelian/saif-agent)
+#### 🦀 [saif-agent](https://github.com/ridloabelian/saif-agent) & [saif-bot](https://github.com/ridloabelian/saif-bot)
+[![Pure Rust](https://img.shields.io/badge/Pure_Rust-0f172a?style=flat-square&logo=rust&logoColor=white)](https://github.com/ridloabelian/saif-agent) [![Tailscale Mesh · WASM](https://img.shields.io/badge/Tailscale_Mesh_%C2%B7_WASM-334155?style=flat-square)](https://github.com/ridloabelian/saif-bot)
 
-**100% pure-Rust autonomous self-improving AI agent** across a 17-crate workspace: `ratatui` TUI, `axum` + WASM dashboard, Tauri v2 desktop shell, SQLite FTS5 v3 memory, and golden `.jsonl` behavioral parity with `hermes-agent`.
+**100% pure-Rust autonomous agent & fleet control plane** (`saif-agent` 17-crate runtime + `saif-bot` multi-harness Tailscale mesh orchestrator): `ratatui` TUI, `axum` + WASM PWA, Tauri v2 desktop, VAPID push & SQLite FTS5.
 
 </td>
     <td width="50%" valign="top">
@@ -243,7 +243,7 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 | **⚙️ Backend & ERP** | `Odoo 18, 19 & 20` (OCA Standard) · `Axum` · `Hono` · `Node.js` · `Serverless Edge` · `REST & GraphQL` |
 | **🖥️ UI, Desktop & TUI** | `React` · `Next.js` · `Astro` · `Tailwind CSS` · `Tauri v2` · `Ratatui` · `WebAssembly` · `Viem` |
 | **🗄️ Data & Search** | `PostgreSQL 17` · `Cloudflare D1, KV, R2 & Queues` · `SQLite (FTS5 / BM25)` · `Parquet` · `Drizzle & Prisma` · `Redis` |
-| **☁️ Edge & DevOps** | `Cloudflare Workers / Pages / Containers` · `Docker Compose` · `Caddy 2` · `Linux VPS` · `GitHub Actions` |
+| **☁️ Edge & DevOps** | `Cloudflare Workers / Pages / Containers` · `Tailscale Mesh` · `Docker Compose` · `Caddy 2` · `Linux VPS` · `GitHub Actions` |
 | **🧠 AI, Quant & Web3** | `Autonomous Agent Runtimes` · `MCP & Citation Guardrails` · `On-Device WebGPU ONNX` · `Multi-Agent Swarms` · `Google SAIF` · `Foundry` · `FFmpeg / Whisper / TTS` |
 
 <picture>
@@ -292,13 +292,14 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 <br>
 
 <details open>
-<summary><b>🤖 Agentic AI, Edge Infrastructure & MCP Servers</b> · <code>26 systems</code></summary>
+<summary><b>🤖 Agentic AI, Edge Infrastructure & MCP Servers</b> · <code>27 systems</code></summary>
 
-*Pure-Rust agent runtimes, edge migration engines, WhatsApp/Cloudflare operating systems, and MCP servers:*
+*Pure-Rust agent runtimes, multi-node fleet control planes, edge migration engines, WhatsApp/Cloudflare operating systems, and MCP servers:*
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**saif-agent**](https://github.com/ridloabelian/saif-agent) | 100% pure-Rust autonomous self-improving AI agent (17-crate workspace: `ratatui` TUI, `axum` + WASM dashboard, Tauri v2 desktop, SQLite FTS5 v3, & golden `.jsonl` behavioral parity with `hermes-agent`). | `Rust · Tauri v2` |
+| [**saif-bot**](https://github.com/ridloabelian/saif-bot) | 100% pure-Rust multi-harness, multi-account & Tailscale multi-node AI agent control plane (SAIF Pillar 5): embedded WASM PWA, VAPID Web Push, Telegram inline approvals, `ratatui` TUI & `SaifGuard` admission control. | `Rust · Tailscale / WASM` |
 | [**edge-anything**](https://github.com/ridloabelian/edge-anything) | Agentic backend-to-edge migration & behavioral parity engine for Cloudflare Workers, D1, KV, R2, Queues & Containers (CLI + MCP + Agent Skills). | `TypeScript · Cloudflare` |
 | [**waflare**](https://github.com/ridloabelian/waflare) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://ridlo.id/waflare) · [![Stars](https://img.shields.io/github/stars/ridloabelian/waflare?style=flat-square&color=f59e0b&label=%E2%98%85)](https://github.com/ridloabelian/waflare/stargazers) | All-in-one Cloudflare Workers & WhatsApp OS unifying 27 open-source patterns: Dual-Mode MCP Server (28 tools), self-hosted CRM & 24h inbox, SQL/RAG, Whisper/TTS voice, & Plexi E2EE key transparency. | `TypeScript · Workers` |
 | [**ghadhul-bashar**](https://github.com/ridloabelian/ghadhul-bashar) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://ridloabelian.github.io/ghadhul-bashar/) | Fast, 100% on-device surgical AI gaze-protection (*Ghadhul Bashar*) browser extension powered by WebGPU/WASM ONNX with zero flash and zero layout breakage. | `TypeScript · WebGPU ONNX` |
@@ -350,13 +351,14 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 <br>
 
 <details open>
-<summary><b>📈 Quantitative Market Intelligence & Risk OS</b> · <code>5 repos</code></summary>
+<summary><b>📈 Quantitative Market Intelligence & Risk OS</b> · <code>6 repos</code></summary>
 
-*Offline RAG SOP auditing, intermarket macro anomaly detection, event-driven backtesting, and capital risk engines:*
+*Offline RAG SOP auditing, Web3 Shariah opportunity auditing, intermarket macro anomaly detection, event-driven backtesting, and capital risk engines:*
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**trading-sop-rag**](https://github.com/ridloabelian/trading-sop-rag) | Offline-first Okapi BM25 retriever, 18-rule pre-trade SOP auditor, and searchable knowledge portal over 199 structured video extractions. | `Python · BM25 RAG` |
+| [**zksr-web3-shariah-brain**](https://github.com/ridloabelian/zksr-web3-shariah-brain) | Zero-dependency distilled Web3 Shariah Second Brain with Agent-Reach X thread pipeline, offline SQLite FTS5/BM25 search, and 12-rule Shariah opportunity auditor. | `Python · FTS5 / BM25` |
 | [**macro-crash-radar**](https://github.com/ridloabelian/macro-crash-radar) | Intermarket crash anomaly monitor (`US10Y`/BOJ unwind, K-Shape divergence, 1000-day cycle) and multi-asset tail-risk hedge planner. | `Python · Macro` |
 | [**lambung-kapal-risk-os**](https://github.com/ridloabelian/lambung-kapal-risk-os) | Zero-dependency ES module risk manager, equal-risk lot sizer, anti-correlation blocker, and post-drawdown ABC recovery web OS. | `JavaScript · Risk OS` |
 | [**fx44-scanner-backtest**](https://github.com/ridloabelian/fx44-scanner-backtest) | 44-pair multi-session market scanner and `>=200`-trade event-driven quant backtest lab with 50% BEP slot unlocking. | `Python · Backtest` |
@@ -367,7 +369,7 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 <br>
 
 <details open>
-<summary><b>🇮🇩 Open Source Blueprints & "Stack Nol Rupiah" Series</b> · <code>8 guides</code></summary>
+<summary><b>🇮🇩 Open Source Blueprints & "Stack Nol Rupiah" Series</b> · <code>9 guides</code></summary>
 
 *Zero-cost cloud architecture guides and curated ecosystems for Indonesian developers and indie hackers:*
 
@@ -380,6 +382,7 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 | [**awesome-supabase-id**](https://github.com/ridloabelian/awesome-supabase-id) | ⚡ **Kitab Supabase:** Postgres, Auth, and Realtime boilerplates and open-source tools for indie hackers. |
 | [**awesome-telegram-infra-id**](https://github.com/ridloabelian/awesome-telegram-infra-id) | ✈️ **Kitab Telegram Infra:** Serverless webhooks, bot frameworks, Mini Apps, and zero-cost alerting pipelines. |
 | [**awesome-huggingface-id**](https://github.com/ridloabelian/awesome-huggingface-id) | 🤗 **Hugging Face Indonesia:** Curated open-weights models, Indonesian NLP/ASR datasets, Spaces, and deployment guides. |
+| [**awesome-local-uncensored-llms**](https://github.com/ridloabelian/awesome-local-uncensored-llms) | 🧠 **Local Open-Weight LLMs:** Curated catalog of 50 free uncensored & abliterated open-weight LLMs with local RAM/VRAM sizing (`Q4_K_M`, `Q8_0`, `FP16`). |
 | [**awesome-meta-platform**](https://github.com/ridloabelian/awesome-meta-platform) | 💬 **Meta Developer Ecosystem:** Curated SDKs, MCP servers, and tools for Meta Ads, Graph API, CAPI, and WhatsApp Cloud API. |
 
 </details>
@@ -392,7 +395,7 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 ### 🌟 Curated Research & Star Directories
 
-I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,350 Categorized · 1,350 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
+I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,350 Categorized · 1,351 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
 
 | Curated Directory | Repos | Distribution | Scope & Highlights |
 | :--- | :---: | :---: | :--- |
