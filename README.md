@@ -392,11 +392,11 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 ### 🌟 Curated Research & Star Directories
 
-I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,327 Categorized · 1,327 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
+I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,326 Categorized · 1,327 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
 
 | Curated Directory | Repos | Distribution | Scope & Highlights |
 | :--- | :---: | :---: | :--- |
-| 🤖 [**AI Agents & Coding Assistants**](https://github.com/stars/ridloabelian/lists/ai-agents-coding-assistants) | `247` | `██████████` | Agentic coding CLIs (Antigravity, Claude Code, Gemini CLI, OpenCode) & multi-agent harnesses (ADK, A2A, AutoSwarm) |
+| 🤖 [**AI Agents & Coding Assistants**](https://github.com/stars/ridloabelian/lists/ai-agents-coding-assistants) | `246` | `██████████` | Agentic coding CLIs (Antigravity, Claude Code, Gemini CLI, OpenCode) & multi-agent harnesses (ADK, A2A, AutoSwarm) |
 | 🧠 [**LLMs, Local Inference & RAG**](https://github.com/stars/ridloabelian/lists/llms-local-inference-rag) | `176` | `███████░░░` | Local LLM engines (llama.cpp, MLX, Ollama, OpenVINO), Jev/System-1 decision models, gateways & RAG |
 | 🧩 [**MCP Servers & Agent Skills**](https://github.com/stars/ridloabelian/lists/mcp-servers-agent-skills) | `122` | `█████░░░░░` | Model Context Protocol (MCP) servers, engineering & UI skills (agent-skills, stitch-skills, unslop), & prompt libraries |
 | 🎨 [**Creative & Multimodal AI**](https://github.com/stars/ridloabelian/lists/creative-multimodal-ai) | `109` | `████░░░░░░` | Whisper/TTS dubbing, audio & music synthesis (Tone.js, librosa), ComfyUI diffusion, & image restoration (Real-ESRGAN, rembg) |
