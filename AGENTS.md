@@ -19,7 +19,7 @@ GitHub profile README untuk Ridlo Abelian — CEO of Amal Produktif, Founder of 
 - Dynamic GitHub activity & metrics (Profile Details, Stats, Streak, Top Languages by Repo) paired with animated Contribution Snake graph
 - Visual 2-row tech stack strip (SkillIcons) and categorized technology tables
 - Collapsible categorized featured projects (`<details open>`: Waqf & NPO ERP Odoo 18–20 suite — 8 repos incl. `nazhir-reach`, Islamic Knowledge, Jurisprudence & Citation AI — 5 systems (`dalil-guard`, `shamela-engine`, `fiqh-muashir`, `turath-graph`, `quran.uno v1.2.0` Complete Tahfizh Suite), Pure-Rust, Go & Edge Agentic AI / MCP — 27 systems incl. `saif-bot`, `mcp-ssh-server`, `rem`, `edge-pulse`, `gemini-swarm-skill`, `colab-agent-kit`, `agent-spend-kit`, `ghadhul-bashar`, `agent-undo`, `day2-audit`, `tabligh-os`, `edge-funnel`, Web Platforms & Halal Web3/DAO Ledgers — 8 platforms incl. `warm-crm`, `throwaway-event`, Quantitative Market Intelligence & Risk OS — 6 repos incl. `zksr-web3-shariah-brain`, Stack Nol Rupiah & Open-Weight LLM guides — 9 guides incl. `awesome-local-uncensored-llms`, and Hugging Face Open AI Lab `@ridloabelian` — 24 repos: 6 datasets, 9 edge ONNX/LoRA models, 9 `$0` Static Spaces across 3 Featured Collections `11 / 18 / 6`)
-- Automated Curated Star Lists & Research Directories table with distribution bars (16 lists / 1,367 categorized / 1,368 total starred repos, auto-synced via GitHub Actions)
+- Automated Curated Star Lists & Research Directories table with distribution bars (16 lists / 1,367 categorized / 1,371 total starred repos, auto-synced via GitHub Actions)
 - 5-column core operating principles matrix and SVG mission quote banner
 
 ## Key Conventions
