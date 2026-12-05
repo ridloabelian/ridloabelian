@@ -8,3 +8,5 @@
 # Ignored local cache
 .cache/
 *.tmp
+__pycache__/
+*.pyc

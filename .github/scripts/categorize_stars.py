@@ -350,6 +350,8 @@ OVERRIDES: dict[str, str] = {
     "langchain-ai/social-media-agent": "automation-bots-growth",
     "hacksider/Deep-Live-Cam": "creative-multimodal-ai",
     "moltis-org/moltis": "ai-agents-coding-assistants",
+    "aliasmode/aliasmode": "automation-bots-growth",
+    "openenv/OpenEnv": "data-science-ml-foundations",
 }
 
 
