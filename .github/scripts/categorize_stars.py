@@ -352,6 +352,11 @@ OVERRIDES: dict[str, str] = {
     "moltis-org/moltis": "ai-agents-coding-assistants",
     "aliasmode/aliasmode": "automation-bots-growth",
     "openenv/OpenEnv": "data-science-ml-foundations",
+    "ni554n/truecallerjs_bot": "cybersecurity-osint-red-team",
+    "tulir/whatsmeow": "cybersecurity-osint-red-team",
+    "google/libphonenumber": "cybersecurity-osint-red-team",
+    "nyaruka/phonenumbers": "cybersecurity-osint-red-team",
+    "daviddrysdale/python-phonenumbers": "cybersecurity-osint-red-team",
 }
 
 
