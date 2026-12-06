@@ -1,0 +1,35 @@
+name: Update GitHub stats SVGs
+
+on:
+  schedule:
+    - cron: "20 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/generate_github_stats.py"
+      - ".github/workflows/update-stats.yml"
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate activity, stats, streak, and language SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.STAR_LISTS_PAT || secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/generate_github_stats.py --out-dir dist
+      - name: Publish SVGs to stats branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: stats
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
