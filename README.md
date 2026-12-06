@@ -185,27 +185,27 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ridloabelian&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ridloabelian&theme=github" />
-    <img height="145" alt="GitHub Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ridloabelian&theme=github_dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/profile-details-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/profile-details-light.svg" />
+    <img height="168" alt="GitHub Profile Details" src="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/profile-details-dark.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ridloabelian&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ridloabelian&theme=github" />
-    <img height="145" alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ridloabelian&theme=github_dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/stats-light.svg" />
+    <img height="168" alt="GitHub Stats" src="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/stats-dark.svg" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ridloabelian&theme=github-dark-blue&hide_border=false&border_radius=5&background=0d1117&border=2e343b&ring=10b981&fire=34d399&currStreakLabel=10b981&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ridloabelian&theme=default&hide_border=false&border_radius=5&background=ffffff&border=e4e2e2&ring=059669&fire=047857&currStreakLabel=047857&sideLabels=334155&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" />
-    <img height="176" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=ridloabelian&theme=github-dark-blue&hide_border=false&border_radius=5&background=0d1117&border=2e343b&ring=10b981&fire=34d399&currStreakLabel=10b981&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/streak-light.svg" />
+    <img height="182" alt="GitHub Streak" src="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/streak-dark.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ridloabelian&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ridloabelian&theme=github" />
-    <img height="176" alt="Top Languages by Repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ridloabelian&theme=github_dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/langs-light.svg" />
+    <img height="182" alt="Top Languages by Repo" src="https://raw.githubusercontent.com/ridloabelian/ridloabelian/stats/langs-dark.svg" />
   </picture>
 </div>
 
