@@ -361,6 +361,7 @@ OVERRIDES: dict[str, str] = {
     "Niko1221/Strata": "llms-local-inference-rag",
     "unslothai/unsloth": "llms-local-inference-rag",
     "cheipstudio-cmyk/cheip-os": "os-utilities-macos-mobile",
+    "oxidezap/whatsapp-rust": "automation-bots-growth",
 }
 
 
