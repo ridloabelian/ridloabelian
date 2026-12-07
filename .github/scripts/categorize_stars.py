@@ -362,6 +362,14 @@ OVERRIDES: dict[str, str] = {
     "unslothai/unsloth": "llms-local-inference-rag",
     "cheipstudio-cmyk/cheip-os": "os-utilities-macos-mobile",
     "oxidezap/whatsapp-rust": "automation-bots-growth",
+    "alvintnw/news-intelligence-digest": "automation-bots-growth",
+    "lucasgrow/social-media-agent": "automation-bots-growth",
+    "pipixia-labs/open-creative-agent": "creative-multimodal-ai",
+    "lidge-ai/ima2-gen": "creative-multimodal-ai",
+    "fav-devs/stencil": "creative-multimodal-ai",
+    "lumizone/postsider": "automation-bots-growth",
+    "brudex/hype-engine": "automation-bots-growth",
+    "dizzyx/daily-social-report": "automation-bots-growth",
 }
 
 
