@@ -357,6 +357,10 @@ OVERRIDES: dict[str, str] = {
     "google/libphonenumber": "cybersecurity-osint-red-team",
     "nyaruka/phonenumbers": "cybersecurity-osint-red-team",
     "daviddrysdale/python-phonenumbers": "cybersecurity-osint-red-team",
+    "vinta/awesome-python": "awesome-lists-resources",
+    "Niko1221/Strata": "llms-local-inference-rag",
+    "unslothai/unsloth": "llms-local-inference-rag",
+    "cheipstudio-cmyk/cheip-os": "os-utilities-macos-mobile",
 }
 
 
