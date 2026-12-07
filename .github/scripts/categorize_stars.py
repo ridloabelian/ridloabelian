@@ -370,6 +370,9 @@ OVERRIDES: dict[str, str] = {
     "lumizone/postsider": "automation-bots-growth",
     "brudex/hype-engine": "automation-bots-growth",
     "dizzyx/daily-social-report": "automation-bots-growth",
+    "Novada-proxy/novada-hermes-plugin": "mcp-servers-agent-skills",
+    "Lil-Clanky/polytropos": "llms-local-inference-rag",
+    "1276486/ZERO-X-Bypass-Jailbreak": "cybersecurity-osint-red-team",
 }
 
 
@@ -394,7 +397,8 @@ def resolve_token() -> str:
 def graphql(token: str, query: str, variables: dict | None = None) -> dict:
     """Execute a GitHub GraphQL request with retries on transient 5xx/network errors."""
     payload = json.dumps({"query": query, "variables": variables or {}}).encode("utf-8")
-    for attempt in range(3):
+    max_attempts = 6
+    for attempt in range(max_attempts):
         req = urllib.request.Request(
             GRAPHQL_ENDPOINT,
             data=payload,
@@ -411,13 +415,13 @@ def graphql(token: str, query: str, variables: dict | None = None) -> dict:
             break
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")
-            if exc.code in (429, 502, 503, 504) and attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+            if exc.code in (429, 502, 503, 504) and attempt < max_attempts - 1:
+                time.sleep(min(2.0 * (attempt + 1), 10.0))
                 continue
             raise RuntimeError(f"GraphQL HTTP {exc.code}: {detail}") from exc
-        except urllib.error.URLError as exc:
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt < max_attempts - 1:
+                time.sleep(min(2.0 * (attempt + 1), 10.0))
                 continue
             raise RuntimeError(f"GraphQL network error: {exc}") from exc
 
