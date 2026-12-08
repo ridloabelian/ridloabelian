@@ -379,6 +379,7 @@ OVERRIDES: dict[str, str] = {
     "googleworkspace/cli": "devtools-cli-terminal",
     "trefeon/pi-freeflow": "llms-local-inference-rag",
     "mrexodia/toilet-pi": "ai-agents-coding-assistants",
+    "pollen-robotics/microduck": "data-science-ml-foundations",
 }
 
 
