@@ -382,6 +382,11 @@ OVERRIDES: dict[str, str] = {
     "pollen-robotics/microduck": "data-science-ml-foundations",
     "jesdga95/basalt": "llms-local-inference-rag",
     "DrCintas/quantum-safe": "cybersecurity-osint-red-team",
+    "shengshu-ai/Vidu-S3": "motion-graphics-video-3d",
+    "arduino/arduino-ide": "devtools-cli-terminal",
+    "opencv/opencv": "data-science-ml-foundations",
+    "SakanaAI/ShinkaEvolve": "ai-agents-coding-assistants",
+    "PrimeIntellect-ai/verifiers": "data-science-ml-foundations",
 }
 
 
