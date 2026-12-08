@@ -13,6 +13,7 @@ import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 
 GRAPHQL_ENDPOINT = "https://api.github.com/graphql"
 USER_AGENT = "ridloabelian-star-categorizer/1.0"
@@ -373,6 +374,9 @@ OVERRIDES: dict[str, str] = {
     "Novada-proxy/novada-hermes-plugin": "mcp-servers-agent-skills",
     "Lil-Clanky/polytropos": "llms-local-inference-rag",
     "1276486/ZERO-X-Bypass-Jailbreak": "cybersecurity-osint-red-team",
+    "AZeC4/TelegramGroup": "awesome-lists-resources",
+    "JenkinWoo/sheeridVerify": "automation-bots-growth",
+    "googleworkspace/cli": "devtools-cli-terminal",
 }
 
 
@@ -431,7 +435,7 @@ def graphql(token: str, query: str, variables: dict | None = None) -> dict:
 
 
 def fetch_lists_and_memberships(token: str) -> tuple[dict[str, dict], dict[str, list[str]]]:
-    """Fetch all viewer UserLists and paginate each list's items sequentially."""
+    """Fetch all viewer UserLists and paginate each list's items concurrently."""
     lists_query = """
     query {
       viewer {
@@ -475,19 +479,27 @@ def fetch_lists_and_memberships(token: str) -> tuple[dict[str, dict], dict[str, 
             "description": lst.get("description") or "",
             "totalCount": total_count,
         }
-        if total_count == 0:
-            continue
 
+    def _fetch_list_items(list_id: str) -> tuple[str, list[str]]:
+        names: list[str] = []
         cursor: str | None = None
         while True:
-            page = graphql(token, items_query, {"listId": lst["id"], "cursor": cursor})["node"]["items"]
+            page = graphql(token, items_query, {"listId": list_id, "cursor": cursor})["node"]["items"]
             for repo in page["nodes"]:
                 if repo and "nameWithOwner" in repo:
-                    repo_list_ids[repo["nameWithOwner"]].append(lst["id"])
+                    names.append(repo["nameWithOwner"])
             page_info = page["pageInfo"]
             if not page_info["hasNextPage"]:
                 break
             cursor = page_info["endCursor"]
+        return list_id, names
+
+    non_empty_ids = [lst["id"] for lst in lists_by_slug.values() if lst["totalCount"] > 0]
+    if non_empty_ids:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for list_id, names in pool.map(_fetch_list_items, non_empty_ids):
+                for name in names:
+                    repo_list_ids[name].append(list_id)
 
     return lists_by_slug, dict(repo_list_ids)
 
@@ -773,8 +785,11 @@ def main() -> int:
     args = parser.parse_args()
 
     token = resolve_token()
-    lists_by_slug, repo_list_ids = fetch_lists_and_memberships(token)
-    starred = fetch_starred_repos(token)
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        lists_future = pool.submit(fetch_lists_and_memberships, token)
+        starred_future = pool.submit(fetch_starred_repos, token)
+        lists_by_slug, repo_list_ids = lists_future.result()
+        starred = starred_future.result()
 
     uncategorized = [r for r in starred if not repo_list_ids.get(r["repo"])]
     assignments: list[tuple[dict, str, list[str]]] = []
