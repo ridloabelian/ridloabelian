@@ -377,6 +377,8 @@ OVERRIDES: dict[str, str] = {
     "AZeC4/TelegramGroup": "awesome-lists-resources",
     "JenkinWoo/sheeridVerify": "automation-bots-growth",
     "googleworkspace/cli": "devtools-cli-terminal",
+    "trefeon/pi-freeflow": "llms-local-inference-rag",
+    "mrexodia/toilet-pi": "ai-agents-coding-assistants",
 }
 
 
