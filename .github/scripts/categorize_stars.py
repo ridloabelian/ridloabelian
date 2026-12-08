@@ -380,6 +380,8 @@ OVERRIDES: dict[str, str] = {
     "trefeon/pi-freeflow": "llms-local-inference-rag",
     "mrexodia/toilet-pi": "ai-agents-coding-assistants",
     "pollen-robotics/microduck": "data-science-ml-foundations",
+    "jesdga95/basalt": "llms-local-inference-rag",
+    "DrCintas/quantum-safe": "cybersecurity-osint-red-team",
 }
 
 

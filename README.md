@@ -15,7 +15,7 @@
   </p>
   <p>
     <a href="https://linkedin.com/in/ridloabelian"><img src="https://img.shields.io/badge/LinkedIn-ridloabelian-0a66c2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
-    <a href="https://github.com/ridloabelian?tab=stars"><img src="https://img.shields.io/badge/Star_Lists-16_Lists_%C2%B7_1%2C440%E2%98%85-d97706?style=for-the-badge&logo=github&logoColor=white" alt="Curated Star Lists" /></a>
+    <a href="https://github.com/ridloabelian?tab=stars"><img src="https://img.shields.io/badge/Star_Lists-16_Lists_%C2%B7_1%2C445%E2%98%85-d97706?style=for-the-badge&logo=github&logoColor=white" alt="Curated Star Lists" /></a>
     <a href="cv.md"><img src="https://img.shields.io/badge/CV-View_Resume-6366f1?style=for-the-badge&logo=readme&logoColor=white" alt="CV" /></a>
   </p>
 </div>
@@ -64,7 +64,7 @@ Driving the Smart Nazhir Ecosystem 2030, national waqf standards (`PSAK 412/112`
 #### 🌍 Open Source & Research
 [![Creator & Curator](https://img.shields.io/badge/Creator_%26_Curator-70%2B_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/ridloabelian?tab=repositories) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-ridloabelian-ffd21e?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/ridloabelian)
 
-Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, and [16 Star Lists (1,440★)](https://github.com/ridloabelian?tab=stars) for Indonesian builders.
+Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, and [16 Star Lists (1,445★)](https://github.com/ridloabelian?tab=stars) for Indonesian builders.
 
 </td>
   </tr>
@@ -413,19 +413,19 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 ### 🌟 Curated Research & Star Directories
 
-I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,440 Categorized · 1,440 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
+I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,445 Categorized · 1,445 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
 
 | Curated Directory | Repos | Distribution | Scope & Highlights |
 | :--- | :---: | :---: | :--- |
 | 🤖 [**AI Agents & Coding Assistants**](https://github.com/stars/ridloabelian/lists/ai-agents-coding-assistants) | `260` | `██████████` | Agentic coding CLIs (Antigravity, Claude Code, Gemini CLI, OpenCode) & multi-agent harnesses (ADK, A2A, AutoSwarm) |
 | 🧠 [**LLMs, Local Inference & RAG**](https://github.com/stars/ridloabelian/lists/llms-local-inference-rag) | `186` | `███████░░░` | Local LLM engines (llama.cpp, MLX, Ollama, OpenVINO), Jev/System-1 decision models, gateways & RAG |
-| 🧩 [**MCP Servers & Agent Skills**](https://github.com/stars/ridloabelian/lists/mcp-servers-agent-skills) | `134` | `█████░░░░░` | Model Context Protocol (MCP) servers, engineering & UI skills (agent-skills, stitch-skills, unslop), & prompt libraries |
-| 🎨 [**Creative & Multimodal AI**](https://github.com/stars/ridloabelian/lists/creative-multimodal-ai) | `113` | `████░░░░░░` | Whisper/TTS dubbing, audio & music synthesis (Tone.js, librosa), ComfyUI diffusion, & image restoration (Real-ESRGAN, rembg) |
-| 🎬 [**Motion Graphics, Video & 3D**](https://github.com/stars/ridloabelian/lists/motion-graphics-video-3d) | `105` | `████░░░░░░` | Code-driven video & motion studios (Remotion, HyperFrames, Manim, Motion Canvas, GSAP, FFmpeg) & Blender/Godot 3D |
+| 🧩 [**MCP Servers & Agent Skills**](https://github.com/stars/ridloabelian/lists/mcp-servers-agent-skills) | `136` | `█████░░░░░` | Model Context Protocol (MCP) servers, engineering & UI skills (agent-skills, stitch-skills, unslop), & prompt libraries |
+| 🎨 [**Creative & Multimodal AI**](https://github.com/stars/ridloabelian/lists/creative-multimodal-ai) | `114` | `████░░░░░░` | Whisper/TTS dubbing, audio & music synthesis (Tone.js, librosa), ComfyUI diffusion, & image restoration (Real-ESRGAN, rembg) |
+| 🎬 [**Motion Graphics, Video & 3D**](https://github.com/stars/ridloabelian/lists/motion-graphics-video-3d) | `106` | `████░░░░░░` | Code-driven video & motion studios (Remotion, HyperFrames, Manim, Motion Canvas, GSAP, FFmpeg) & Blender/Godot 3D |
 | 🖥️ [**Modern Web Dev & UI Design**](https://github.com/stars/ridloabelian/lists/modern-web-dev-ui-design) | `79` | `███░░░░░░░` | Modern React/Next.js SaaS stacks, AI UI builders, Three.js/Babylon.js/WebGL, & Canvas/SVG animation engines |
 | ⚡ [**Automation, Bots & Growth**](https://github.com/stars/ridloabelian/lists/automation-bots-growth) | `78` | `███░░░░░░░` | AI browser automation (Skyvern, Stagehand, Playwright), multi-channel publishing, & growth/ads scrapers |
+| 🛡️ [**Cybersecurity, OSINT & Red Team**](https://github.com/stars/ridloabelian/lists/cybersecurity-osint-red-team) | `77` | `███░░░░░░░` | Autonomous pentesting & bug-hunting agents, AI code/skill security scanners (Mantis, SkillSpector), OSINT engines, & Nuclei |
 | ☁️ [**DevOps, Cloud & Self-Hosted**](https://github.com/stars/ridloabelian/lists/devops-cloud-self-hosted) | `76` | `███░░░░░░░` | Cloudflare Workers/D1/R2 edge apps, Docker & PaaS (Dokploy, Arcane), observability, & homelab stacks |
-| 🛡️ [**Cybersecurity, OSINT & Red Team**](https://github.com/stars/ridloabelian/lists/cybersecurity-osint-red-team) | `76` | `███░░░░░░░` | Autonomous pentesting & bug-hunting agents, AI code/skill security scanners (Mantis, SkillSpector), OSINT engines, & Nuclei |
 | 📱 [**OS Utilities, macOS & Mobile**](https://github.com/stars/ridloabelian/lists/os-utilities-macos-mobile) | `76` | `███░░░░░░░` | macOS utilities & launchers, Android cloud/remote control (scrcpy, redroid), & computer-use sandboxes |
 | 📚 [**Awesome Lists & Resources**](https://github.com/stars/ridloabelian/lists/awesome-lists-resources) | `63` | `██░░░░░░░░` | Curated developer directories, engineering roadmaps, system design handbooks, & free LLM/cloud tiers |
 | 💼 [**Business, Fintech & Career**](https://github.com/stars/ridloabelian/lists/business-fintech-career) | `57` | `██░░░░░░░░` | Open-source ERP, CRM & billing SaaS (Odoo, Twenty, Hyperswitch, Lago, Documenso, AFFiNE), WhatsApp Cloud, & GTM/career ops |
