@@ -62,7 +62,7 @@ Driving the Smart Nazhir Ecosystem 2030, national waqf standards (`PSAK 412/112`
     <td width="50%" valign="top">
 
 #### 🌍 Open Source & Research
-[![Creator & Curator](https://img.shields.io/badge/Creator_%26_Curator-70%2B_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/ridloabelian?tab=repositories) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-ridloabelian-ffd21e?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/ridloabelian)
+[![Creator & Curator](https://img.shields.io/badge/Creator_%26_Curator-80%2B_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/ridloabelian?tab=repositories) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-ridloabelian-ffd21e?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/ridloabelian)
 
 Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, and [16 Star Lists (1,487★)](https://github.com/ridloabelian?tab=stars) for Indonesian builders.
 
@@ -132,6 +132,25 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 [![Go · Bash AST](https://img.shields.io/badge/Go_SSH_MCP-00add8?style=flat-square&logo=go&logoColor=white)](https://github.com/ridloabelian/mcp-ssh-server) [![Multi-Edge Ops](https://img.shields.io/badge/Zero--Dep_Edge_Ops-334155?style=flat-square)](https://github.com/ridloabelian/edge-pulse)
 
 **Hardened infra & intelligence tooling**: zero-agent Go SSH/SFTP MCP with Bash AST policy guardrails, zero-key marketing intelligence (`rem`), and multi-edge free-tier HTTP uptime monitoring (`edge-pulse`).
+
+</td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+
+#### 🇮🇩 [nusastack](https://github.com/ridloabelian/nusastack)
+[![Zero-PyTorch ONNX](https://img.shields.io/badge/Zero--PyTorch_ONNX-0f172a?style=flat-square&logo=python&logoColor=white)](https://github.com/ridloabelian/nusastack) [![WASM Playground](https://img.shields.io/badge/live_playground-10b981?style=flat-square)](https://huggingface.co/spaces/ridloabelian/nusastack-playground)
+
+**Indonesian Sovereign AI quartet SDK, HTTP/MCP server & WASM playground** unifying [`nusadoc`](https://github.com/ridloabelian/nusadoc) OCR (`Qwen3-VL-4B`), [`tamengnusa`](https://github.com/ridloabelian/tamengnusa) anti-judol/UU-PDP guard, [`nusarag`](https://github.com/ridloabelian/nusarag) 8K Matryoshka retrieval & [`nusaverif`](https://github.com/ridloabelian/nusaverif) hallucination verifier.
+
+</td>
+    <td width="50%" valign="top">
+
+#### 🧾 [coretax-mcp](https://github.com/ridloabelian/coretax-mcp) & [mcp-whatsapp-rs](https://github.com/ridloabelian/mcp-whatsapp-rs)
+[![Coretax DJP MCP](https://img.shields.io/badge/Coretax_DJP_MCP-0ea5e9?style=flat-square)](https://github.com/ridloabelian/coretax-mcp) [![Rust Silent-Reader](https://img.shields.io/badge/Rust_Silent--Reader-ea580c?style=flat-square&logo=rust&logoColor=white)](https://github.com/ridloabelian/mcp-whatsapp-rs)
+
+**Deterministic civic & personal MCP tooling**: offline BigInt Indonesia Coretax DJP server (`e-Faktur`, `PPh 21 TER`, `SPT Masa PPN`, XLSX↔XML) paired with a single-binary read-only Rust WhatsApp archiver & 10-tool MCP (`whatsapp-rust` + `rmcp`).
 
 </td>
   </tr>
@@ -292,7 +311,24 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 <br>
 
 <details open>
-<summary><b>🤖 Agentic AI, Edge Infrastructure & MCP Servers</b> · <code>27 systems</code></summary>
+<summary><b>🇮🇩 Indonesian Sovereign AI Suite (NusaStack Quartet)</b> · <code>5 repos</code></summary>
+
+*Zero-PyTorch Indonesian sovereign AI pipeline (Stage 0 → Stage 3) with clean-room benchmarks, edge QUInt8 ONNX models, LoRA adapters, MCP server, and 100% client-side WASM playgrounds:*
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**nusastack**](https://github.com/ridloabelian/nusastack) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://huggingface.co/spaces/ridloabelian/nusastack-playground) | Zero-PyTorch Indonesian Sovereign AI orchestration SDK, Python stdlib HTTP/MCP JSON-RPC 2.0 server, and SHA-256 verified WASM playground uniting `NusaDoc`, `TamengNusa`, `NusaRAG`, & `NusaVerif`. | `Python · ONNX / MCP / WASM` |
+| [**nusadoc**](https://github.com/ridloabelian/nusadoc) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://huggingface.co/spaces/ridloabelian/nusadoc-playground) | Stage-0 Indonesian scanned document OCR & structured JSON extractor (`Qwen3-VL-4B` LoRA + clean-room `nusadoc-bench`: `75.00%` exact record, `99.72%` IDR tax exact). | `Python · Qwen3-VL LoRA` |
+| [**tamengnusa**](https://github.com/ridloabelian/tamengnusa) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://huggingface.co/spaces/ridloabelian/tamengnusa-playground) | Stage-1 Indonesian digital threat, anti-judol/scam/APK-phishing & UU-PDP PII redaction AI suite (`mmBERT-8K QUInt8 ONNX` + `Qwen3-4B` LoRA + `tamengnusa-bench`). | `Python · mmBERT ONNX / LoRA` |
+| [**nusarag**](https://github.com/ridloabelian/nusarag) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://huggingface.co/spaces/ridloabelian/nusarag-playground) | Stage-2 8K-context Matryoshka embedder (`mmBERT` `384→64d` QUInt8 ONNX) & instruction-aware `Qwen3-Reranker-0.6B` suite for asymmetric Indonesian RAG (`nusarag-bench`). | `Python · mmBERT / Qwen3` |
+| [**nusaverif**](https://github.com/ridloabelian/nusaverif) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://huggingface.co/spaces/ridloabelian/nusaverif-playground) | Stage-3 8K Indonesian RAG hallucination span detector (`mmBERT` ONNX, `0.9611–0.9824` Char-Span F1) & claim groundedness judge (`Qwen3-4B` QLoRA + `nusaverif-bench`). | `Python · mmBERT / QLoRA` |
+
+</details>
+
+<br>
+
+<details open>
+<summary><b>🤖 Agentic AI, Edge Infrastructure & MCP Servers</b> · <code>29 systems</code></summary>
 
 *Pure-Rust agent runtimes, multi-node fleet control planes, edge migration engines, WhatsApp/Cloudflare operating systems, and MCP servers:*
 
@@ -306,6 +342,8 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 | [**agent-spend-kit**](https://github.com/ridloabelian/agent-spend-kit) | Self-hosted budget controller, single-use virtual-card policy engine, human approval queue, and multi-format receipt reconciliation ledger for autonomous AI agents. | `TypeScript · Agent FinOps` |
 | [**agent-undo**](https://github.com/ridloabelian/agent-undo) | Open-source transactional firewall, MCP proxy, and undo/grace-period safety layer for autonomous AI agents. | `TypeScript · MCP Safety` |
 | [**mcp-ssh-server**](https://github.com/ridloabelian/mcp-ssh-server) | Zero-agent multi-host SSH & SFTP MCP server in Go with Bash AST policy engine, strict `known_hosts`, `ProxyJump`, and secret redaction. | `Go · SSH / MCP` |
+| [**coretax-mcp**](https://github.com/ridloabelian/coretax-mcp) | Offline deterministic MCP server, CLI & TypeScript library for Indonesia General PKP Coretax DJP (`e-Faktur`, `Retur`, `e-Bupot Unifikasi`, `PPh 21 TER`, `SPT Masa PPN`, BigInt math & XLSX↔XML). | `TypeScript · Coretax MCP` |
+| [**mcp-whatsapp-rs**](https://github.com/ridloabelian/mcp-whatsapp-rs) | Single-binary, 100% read-only silent-reader WhatsApp collector daemon & 10-tool MCP server in Rust (`whatsapp-rust` + `rmcp` + `rusqlite` WAL/FTS5, zero write surface). | `Rust · Silent-Reader MCP` |
 | [**rem**](https://github.com/ridloabelian/rem) | Free-first, hardened Reverse Engineering Marketing toolkit (`CLI + MCP + SKILL.md`) with 11 zero-key collectors, strict evidence contracts, evals & daily canary CI. | `TypeScript · CLI / MCP` |
 | [**edge-pulse**](https://github.com/ridloabelian/edge-pulse) | 100% free-tier multi-edge server & HTTP uptime monitor (Cloudflare Workers/D1, Vercel/Netlify/Deno + Turso, Node 22) with zero runtime deps. | `TypeScript · Multi-Edge` |
 | [**gemini-swarm-skill**](https://github.com/ridloabelian/gemini-swarm-skill) | Clean-room multi-agent swarm orchestration skill for Gemini Skills/Tasks, Claude Code, Gemini CLI & Codex with wave locking, worker memory, git worktrees & offline dashboard. | `Python · Multi-Agent` |
@@ -337,7 +375,7 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**waqf-dao**](https://github.com/ridloabelian/waqf-dao) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://waqf-dao-explorer.pages.dev) | Institutional Waqf DAO Protocol on Ethereum L2: Shariah-compliant endowment vaults (AAOIFI SS 60 & PSAK 412), Dual-Chamber Digital Hisbah Governance, Odoo 20 Merkle Oracle, & AI CIO forensic due diligence. | `Python · Ethereum L2` |
+| [**waqf-dao**](https://github.com/ridloabelian/waqf-dao) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://waqf-dao-explorer.pages.dev) | Institutional Waqf DAO Protocol on Ethereum L2: Shariah-compliant endowment vaults (AAOIFI SS 60 & PSAK 412), Dual-Chamber Digital Hisbah Governance, Odoo 20 Merkle Oracle, & AI CIO forensic due diligence. | `TypeScript · Ethereum L2` |
 | [**waqf-chain**](https://github.com/ridloabelian/waqf-chain) | Open-source immutable ledger and public dashboard for transparent, tamper-proof waqf reporting (Hono API, Next.js 14, Prisma/PostgreSQL, Redis). | `TypeScript · Next.js` |
 | [**shariah-defi-yield-saver-poc**](https://github.com/ridloabelian/shariah-defi-yield-saver-poc) | Certified Shariah-compliant Web3 DeFi Yield Vault & Halal DEX Liquidity PoC (`100% Zero Riba`) with Foundry (*Akad Musyarakah*, Uniswap V3 LP fee sharing) and Next.js + Viem. | `Solidity · Foundry` |
 | [**nazhir.id**](https://github.com/ridloabelian/nazhir.id) · [![Live](https://img.shields.io/badge/live-10b981?style=flat-square)](https://nazhir.id) | Unified dashboard for national waqf administration and the Smart Nazhir Ecosystem 2030. | `TypeScript · SaaS` |
