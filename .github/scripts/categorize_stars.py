@@ -388,6 +388,7 @@ OVERRIDES: dict[str, str] = {
     "SakanaAI/ShinkaEvolve": "ai-agents-coding-assistants",
     "PrimeIntellect-ai/verifiers": "data-science-ml-foundations",
     "jackwener/OpenCLI": "automation-bots-growth",
+    "openJiuwen-ai/agent-security": "cybersecurity-osint-red-team",
 }
 
 
