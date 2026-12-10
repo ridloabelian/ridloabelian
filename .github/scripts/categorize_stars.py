@@ -389,6 +389,10 @@ OVERRIDES: dict[str, str] = {
     "PrimeIntellect-ai/verifiers": "data-science-ml-foundations",
     "jackwener/OpenCLI": "automation-bots-growth",
     "openJiuwen-ai/agent-security": "cybersecurity-osint-red-team",
+    "GoogleChrome/modern-web-guidance": "mcp-servers-agent-skills",
+    "google-ai-edge/mediapipe": "data-science-ml-foundations",
+    "IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub": "awesome-lists-resources",
+    "ShinMegamiBoson/lookatmyquant": "llms-local-inference-rag",
 }
 
 
