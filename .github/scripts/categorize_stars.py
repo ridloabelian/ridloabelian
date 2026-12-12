@@ -409,6 +409,8 @@ OVERRIDES: dict[str, str] = {
     "ethanplusai/sellbird": "automation-bots-growth",
     "elastic/elasticsearch": "devops-cloud-self-hosted",
     "supercorp-ai/supercov": "ai-agents-coding-assistants",
+    "sarvarbekabdupattoyev/dictator-win": "ai-agents-coding-assistants",
+    "roborick/hermes-vault-memory": "ai-agents-coding-assistants",
 }
 
 
