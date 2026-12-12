@@ -451,21 +451,21 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 ### 🌟 Curated Research & Star Directories
 
-I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,560 Categorized · 1,569 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
+I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,569 Categorized · 1,569 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
 
 | Curated Directory | Repos | Distribution | Scope & Highlights |
 | :--- | :---: | :---: | :--- |
 | 🤖 [**AI Agents & Coding Assistants**](https://github.com/stars/ridloabelian/lists/ai-agents-coding-assistants) | `291` | `██████████` | Agentic coding CLIs (Antigravity, Claude Code, Gemini CLI, OpenCode) & multi-agent harnesses (ADK, A2A, AutoSwarm) |
 | 🧠 [**LLMs, Local Inference & RAG**](https://github.com/stars/ridloabelian/lists/llms-local-inference-rag) | `198` | `███████░░░` | Local LLM engines (llama.cpp, MLX, Ollama, OpenVINO), Jev/System-1 decision models, gateways & RAG |
-| 🧩 [**MCP Servers & Agent Skills**](https://github.com/stars/ridloabelian/lists/mcp-servers-agent-skills) | `158` | `█████░░░░░` | Model Context Protocol (MCP) servers, engineering & UI skills (agent-skills, stitch-skills, unslop), & prompt libraries |
-| 🎨 [**Creative & Multimodal AI**](https://github.com/stars/ridloabelian/lists/creative-multimodal-ai) | `120` | `████░░░░░░` | Whisper/TTS dubbing, audio & music synthesis (Tone.js, librosa), ComfyUI diffusion, & image restoration (Real-ESRGAN, rembg) |
+| 🧩 [**MCP Servers & Agent Skills**](https://github.com/stars/ridloabelian/lists/mcp-servers-agent-skills) | `164` | `██████░░░░` | Model Context Protocol (MCP) servers, engineering & UI skills (agent-skills, stitch-skills, unslop), & prompt libraries |
+| 🎨 [**Creative & Multimodal AI**](https://github.com/stars/ridloabelian/lists/creative-multimodal-ai) | `121` | `████░░░░░░` | Whisper/TTS dubbing, audio & music synthesis (Tone.js, librosa), ComfyUI diffusion, & image restoration (Real-ESRGAN, rembg) |
 | 🎬 [**Motion Graphics, Video & 3D**](https://github.com/stars/ridloabelian/lists/motion-graphics-video-3d) | `115` | `████░░░░░░` | Code-driven video & motion studios (Remotion, HyperFrames, Manim, Motion Canvas, GSAP, FFmpeg) & Blender/Godot 3D |
 | ⚡ [**Automation, Bots & Growth**](https://github.com/stars/ridloabelian/lists/automation-bots-growth) | `81` | `███░░░░░░░` | AI browser automation (Skyvern, Stagehand, Playwright), multi-channel publishing, & growth/ads scrapers |
 | 🛡️ [**Cybersecurity, OSINT & Red Team**](https://github.com/stars/ridloabelian/lists/cybersecurity-osint-red-team) | `80` | `███░░░░░░░` | Autonomous pentesting & bug-hunting agents, AI code/skill security scanners (Mantis, SkillSpector), OSINT engines, & Nuclei |
 | 📱 [**OS Utilities, macOS & Mobile**](https://github.com/stars/ridloabelian/lists/os-utilities-macos-mobile) | `80` | `███░░░░░░░` | macOS utilities & launchers, Android cloud/remote control (scrcpy, redroid), & computer-use sandboxes |
 | 🖥️ [**Modern Web Dev & UI Design**](https://github.com/stars/ridloabelian/lists/modern-web-dev-ui-design) | `80` | `███░░░░░░░` | Modern React/Next.js SaaS stacks, AI UI builders, Three.js/Babylon.js/WebGL, & Canvas/SVG animation engines |
 | ☁️ [**DevOps, Cloud & Self-Hosted**](https://github.com/stars/ridloabelian/lists/devops-cloud-self-hosted) | `78` | `███░░░░░░░` | Cloudflare Workers/D1/R2 edge apps, Docker & PaaS (Dokploy, Arcane), observability, & homelab stacks |
-| 📚 [**Awesome Lists & Resources**](https://github.com/stars/ridloabelian/lists/awesome-lists-resources) | `66` | `██░░░░░░░░` | Curated developer directories, engineering roadmaps, system design handbooks, & free LLM/cloud tiers |
+| 📚 [**Awesome Lists & Resources**](https://github.com/stars/ridloabelian/lists/awesome-lists-resources) | `68` | `██░░░░░░░░` | Curated developer directories, engineering roadmaps, system design handbooks, & free LLM/cloud tiers |
 | 💼 [**Business, Fintech & Career**](https://github.com/stars/ridloabelian/lists/business-fintech-career) | `59` | `██░░░░░░░░` | Open-source ERP, CRM & billing SaaS (Odoo, Twenty, Hyperswitch, Lago, Documenso, AFFiNE), WhatsApp Cloud, & GTM/career ops |
 | 🔧 [**DevTools, CLI & Terminal**](https://github.com/stars/ridloabelian/lists/devtools-cli-terminal) | `52` | `██░░░░░░░░` | High-performance editors (Zed), terminals (cmux, Oh My Posh), codebase search (tgrep), & CLI dev workflows |
 | 📊 [**Quant Trading, Markets & Web3**](https://github.com/stars/ridloabelian/lists/quant-trading-markets-web3) | `48` | `██░░░░░░░░` | Algorithmic & agentic trading (Freqtrade, NautilusTrader, Kronos), IDX/stock intelligence, TradingView, & Bitcoin/DeFi |

@@ -395,6 +395,8 @@ OVERRIDES: dict[str, str] = {
     "ShinMegamiBoson/lookatmyquant": "llms-local-inference-rag",
     "komako-workshop/stringers": "mcp-servers-agent-skills",
     "gotgenes/pi-anthropic-auth": "ai-agents-coding-assistants",
+    "jaxxchen003/muse-use-cases": "awesome-lists-resources",
+    "Frio99/muse-ugc-skills": "mcp-servers-agent-skills",
     "xikhar/playbanana3": "motion-graphics-video-3d",
     "Anionex/banana-slides": "creative-multimodal-ai",
     "gavrielc/Nano-PDF": "creative-multimodal-ai",
