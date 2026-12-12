@@ -406,6 +406,8 @@ OVERRIDES: dict[str, str] = {
     "yxssxn/skilluminati": "ai-agents-coding-assistants",
     "Santrionlinecom/hermes-android-pilot": "ai-agents-coding-assistants",
     "jungwoos/hermes-plugin-face": "ai-agents-coding-assistants",
+    "ethanplusai/sellbird": "automation-bots-growth",
+    "elastic/elasticsearch": "devops-cloud-self-hosted",
 }
 
 
