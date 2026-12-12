@@ -420,6 +420,7 @@ OVERRIDES: dict[str, str] = {
     "redox-os/redox": "os-utilities-macos-mobile",
     "asterinas/asterinas": "os-utilities-macos-mobile",
     "theseus-os/Theseus": "os-utilities-macos-mobile",
+    "conorbronsdon/avoid-ai-writing": "mcp-servers-agent-skills",
 }
 
 
