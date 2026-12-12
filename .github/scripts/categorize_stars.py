@@ -401,6 +401,8 @@ OVERRIDES: dict[str, str] = {
     "Anionex/banana-slides": "creative-multimodal-ai",
     "gavrielc/Nano-PDF": "creative-multimodal-ai",
     "boona13/image-extender": "creative-multimodal-ai",
+    "fitchmultz/pi-oracle": "ai-agents-coding-assistants",
+    "Gybra/pi-whatsapp": "ai-agents-coding-assistants",
 }
 
 
