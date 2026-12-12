@@ -403,6 +403,9 @@ OVERRIDES: dict[str, str] = {
     "boona13/image-extender": "creative-multimodal-ai",
     "fitchmultz/pi-oracle": "ai-agents-coding-assistants",
     "Gybra/pi-whatsapp": "ai-agents-coding-assistants",
+    "yxssxn/skilluminati": "ai-agents-coding-assistants",
+    "Santrionlinecom/hermes-android-pilot": "ai-agents-coding-assistants",
+    "jungwoos/hermes-plugin-face": "ai-agents-coding-assistants",
 }
 
 
