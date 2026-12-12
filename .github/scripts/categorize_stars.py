@@ -411,6 +411,7 @@ OVERRIDES: dict[str, str] = {
     "supercorp-ai/supercov": "ai-agents-coding-assistants",
     "sarvarbekabdupattoyev/dictator-win": "ai-agents-coding-assistants",
     "roborick/hermes-vault-memory": "ai-agents-coding-assistants",
+    "alchaincyf/huashu-douyin-kit": "mcp-servers-agent-skills",
 }
 
 
