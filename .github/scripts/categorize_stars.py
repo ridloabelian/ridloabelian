@@ -394,6 +394,7 @@ OVERRIDES: dict[str, str] = {
     "IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub": "awesome-lists-resources",
     "ShinMegamiBoson/lookatmyquant": "llms-local-inference-rag",
     "komako-workshop/stringers": "mcp-servers-agent-skills",
+    "gotgenes/pi-anthropic-auth": "ai-agents-coding-assistants",
     "xikhar/playbanana3": "motion-graphics-video-3d",
     "Anionex/banana-slides": "creative-multimodal-ai",
     "gavrielc/Nano-PDF": "creative-multimodal-ai",
