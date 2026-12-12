@@ -408,6 +408,7 @@ OVERRIDES: dict[str, str] = {
     "jungwoos/hermes-plugin-face": "ai-agents-coding-assistants",
     "ethanplusai/sellbird": "automation-bots-growth",
     "elastic/elasticsearch": "devops-cloud-self-hosted",
+    "supercorp-ai/supercov": "ai-agents-coding-assistants",
 }
 
 
