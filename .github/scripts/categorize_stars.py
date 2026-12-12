@@ -414,6 +414,8 @@ OVERRIDES: dict[str, str] = {
     "alchaincyf/huashu-douyin-kit": "mcp-servers-agent-skills",
     "shariqriazz/pi-power-pack": "ai-agents-coding-assistants",
     "yixin2021/pi-desktop": "ai-agents-coding-assistants",
+    "Mnstanchev/pi-codemode-kit": "ai-agents-coding-assistants",
+    "krishnanunnir/tandem": "ai-agents-coding-assistants",
 }
 
 
