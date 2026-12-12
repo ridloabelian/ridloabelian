@@ -393,6 +393,7 @@ OVERRIDES: dict[str, str] = {
     "google-ai-edge/mediapipe": "data-science-ml-foundations",
     "IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub": "awesome-lists-resources",
     "ShinMegamiBoson/lookatmyquant": "llms-local-inference-rag",
+    "komako-workshop/stringers": "mcp-servers-agent-skills",
     "xikhar/playbanana3": "motion-graphics-video-3d",
     "Anionex/banana-slides": "creative-multimodal-ai",
     "gavrielc/Nano-PDF": "creative-multimodal-ai",
