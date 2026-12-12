@@ -416,6 +416,10 @@ OVERRIDES: dict[str, str] = {
     "yixin2021/pi-desktop": "ai-agents-coding-assistants",
     "Mnstanchev/pi-codemode-kit": "ai-agents-coding-assistants",
     "krishnanunnir/tandem": "ai-agents-coding-assistants",
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": "os-utilities-macos-mobile",
+    "redox-os/redox": "os-utilities-macos-mobile",
+    "asterinas/asterinas": "os-utilities-macos-mobile",
+    "theseus-os/Theseus": "os-utilities-macos-mobile",
 }
 
 
