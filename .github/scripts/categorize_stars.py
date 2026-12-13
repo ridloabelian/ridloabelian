@@ -422,6 +422,7 @@ OVERRIDES: dict[str, str] = {
     "theseus-os/Theseus": "os-utilities-macos-mobile",
     "conorbronsdon/avoid-ai-writing": "mcp-servers-agent-skills",
     "Ray-lea/Argus": "os-utilities-macos-mobile",
+    "Koimsurai/Arke": "os-utilities-macos-mobile",
 }
 
 
