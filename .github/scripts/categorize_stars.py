@@ -424,6 +424,8 @@ OVERRIDES: dict[str, str] = {
     "Ray-lea/Argus": "os-utilities-macos-mobile",
     "Koimsurai/Arke": "os-utilities-macos-mobile",
     "nextcloud/server": "devops-cloud-self-hosted",
+    "IST-DASLab/GSQ": "llms-local-inference-rag",
+    "IST-DASLab/RCO": "llms-local-inference-rag",
 }
 
 
