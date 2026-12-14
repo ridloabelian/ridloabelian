@@ -429,6 +429,7 @@ OVERRIDES: dict[str, str] = {
     "openai/plugins": "mcp-servers-agent-skills",
     "openai/shap-e": "motion-graphics-video-3d",
     "openai/openai-fm": "creative-multimodal-ai",
+    "spin311/epic-free-games-claim": "automation-bots-growth",
 }
 
 
