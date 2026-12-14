@@ -39,6 +39,7 @@ LIST_DESCRIPTIONS: dict[str, str] = {
 }
 
 OVERRIDES: dict[str, str] = {
+    "kimtaeyoon83/mcp-server-youtube-transcript": "mcp-servers-agent-skills",
     "EnriqueKhai/JaneStreetETC22": "quant-trading-markets-web3",
     "Aran404/SpotAPI": "automation-bots-growth",
     "ViceVerse-cz/Serein": "os-utilities-macos-mobile",
