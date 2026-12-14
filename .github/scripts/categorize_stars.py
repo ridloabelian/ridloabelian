@@ -426,6 +426,9 @@ OVERRIDES: dict[str, str] = {
     "nextcloud/server": "devops-cloud-self-hosted",
     "IST-DASLab/GSQ": "llms-local-inference-rag",
     "IST-DASLab/RCO": "llms-local-inference-rag",
+    "openai/plugins": "mcp-servers-agent-skills",
+    "openai/shap-e": "motion-graphics-video-3d",
+    "openai/openai-fm": "creative-multimodal-ai",
 }
 
 
