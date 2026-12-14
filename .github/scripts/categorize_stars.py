@@ -433,6 +433,7 @@ OVERRIDES: dict[str, str] = {
     "openai/shap-e": "motion-graphics-video-3d",
     "openai/openai-fm": "creative-multimodal-ai",
     "spin311/epic-free-games-claim": "automation-bots-growth",
+    "MehaanM/Operation-Phantom32": "cybersecurity-osint-red-team",
 }
 
 
