@@ -39,6 +39,7 @@ LIST_DESCRIPTIONS: dict[str, str] = {
 }
 
 OVERRIDES: dict[str, str] = {
+    "homieyangg/muse-auto-approve": "automation-bots-growth",
     "markmini1234/ARTEX-Ultra": "cybersecurity-osint-red-team",
     "kimtaeyoon83/mcp-server-youtube-transcript": "mcp-servers-agent-skills",
     "EnriqueKhai/JaneStreetETC22": "quant-trading-markets-web3",
