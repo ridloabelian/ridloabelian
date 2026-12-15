@@ -436,6 +436,7 @@ OVERRIDES: dict[str, str] = {
     "MehaanM/Operation-Phantom32": "cybersecurity-osint-red-team",
     "ACE-Music/ACE-Music-V1-Flash": "creative-multimodal-ai",
     "QwenLM/Qwen-SVG": "creative-multimodal-ai",
+    "qbittorrent/qBittorrent": "os-utilities-macos-mobile",
 }
 
 
