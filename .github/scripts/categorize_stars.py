@@ -440,6 +440,7 @@ OVERRIDES: dict[str, str] = {
     "zaproxy/zaproxy": "cybersecurity-osint-red-team",
     "jxnl/personal-monorepo-template": "mcp-servers-agent-skills",
     "567-labs/instructor": "llms-local-inference-rag",
+    "itsflownium/mercury-hermes-rust-rewrite": "ai-agents-coding-assistants",
 }
 
 
