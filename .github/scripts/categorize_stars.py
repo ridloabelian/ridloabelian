@@ -441,6 +441,7 @@ OVERRIDES: dict[str, str] = {
     "jxnl/personal-monorepo-template": "mcp-servers-agent-skills",
     "567-labs/instructor": "llms-local-inference-rag",
     "itsflownium/mercury-hermes-rust-rewrite": "ai-agents-coding-assistants",
+    "kelvinkn17/skills": "motion-graphics-video-3d",
 }
 
 
