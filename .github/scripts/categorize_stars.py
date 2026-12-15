@@ -438,6 +438,8 @@ OVERRIDES: dict[str, str] = {
     "QwenLM/Qwen-SVG": "creative-multimodal-ai",
     "qbittorrent/qBittorrent": "os-utilities-macos-mobile",
     "zaproxy/zaproxy": "cybersecurity-osint-red-team",
+    "jxnl/personal-monorepo-template": "mcp-servers-agent-skills",
+    "567-labs/instructor": "llms-local-inference-rag",
 }
 
 
