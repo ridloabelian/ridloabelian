@@ -443,6 +443,9 @@ OVERRIDES: dict[str, str] = {
     "itsflownium/mercury-hermes-rust-rewrite": "ai-agents-coding-assistants",
     "kelvinkn17/skills": "motion-graphics-video-3d",
     "rive-app/rive-wasm": "motion-graphics-video-3d",
+    "gemini-cli-extensions/ralph": "ai-agents-coding-assistants",
+    "xikhar/terrabanana": "motion-graphics-video-3d",
+    "HisMax/RedInk": "creative-multimodal-ai",
 }
 
 
