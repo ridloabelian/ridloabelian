@@ -451,13 +451,13 @@ Shipping open-source `Odoo 18–20` NPO suites, `Stack Rp 0` cloud blueprints, a
 
 ### 🌟 Curated Research & Star Directories
 
-I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,779 Categorized · 1,779 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
+I actively curate open-source tooling, agent frameworks, and infrastructure patterns across **[16 Curated Star Lists (1,778 Categorized · 1,779 Total Starred Repositories)](https://github.com/ridloabelian?tab=stars)** — *auto-synced daily via GitHub Actions*:
 
 | Curated Directory | Repos | Distribution | Scope & Highlights |
 | :--- | :---: | :---: | :--- |
 | 🤖 [**AI Agents & Coding Assistants**](https://github.com/stars/ridloabelian/lists/ai-agents-coding-assistants) | `352` | `██████████` | Agentic coding CLIs (Antigravity, Claude Code, Gemini CLI, OpenCode) & multi-agent harnesses (ADK, A2A, AutoSwarm) |
 | 🧠 [**LLMs, Local Inference & RAG**](https://github.com/stars/ridloabelian/lists/llms-local-inference-rag) | `224` | `██████░░░░` | Local LLM engines (llama.cpp, MLX, Ollama, OpenVINO), Jev/System-1 decision models, gateways & RAG |
-| 🧩 [**MCP Servers & Agent Skills**](https://github.com/stars/ridloabelian/lists/mcp-servers-agent-skills) | `205` | `██████░░░░` | Model Context Protocol (MCP) servers, engineering & UI skills (agent-skills, stitch-skills, unslop), & prompt libraries |
+| 🧩 [**MCP Servers & Agent Skills**](https://github.com/stars/ridloabelian/lists/mcp-servers-agent-skills) | `204` | `██████░░░░` | Model Context Protocol (MCP) servers, engineering & UI skills (agent-skills, stitch-skills, unslop), & prompt libraries |
 | 🎬 [**Motion Graphics, Video & 3D**](https://github.com/stars/ridloabelian/lists/motion-graphics-video-3d) | `135` | `████░░░░░░` | Code-driven video & motion studios (Remotion, HyperFrames, Manim, Motion Canvas, GSAP, FFmpeg) & Blender/Godot 3D |
 | 🎨 [**Creative & Multimodal AI**](https://github.com/stars/ridloabelian/lists/creative-multimodal-ai) | `127` | `████░░░░░░` | Whisper/TTS dubbing, audio & music synthesis (Tone.js, librosa), ComfyUI diffusion, & image restoration (Real-ESRGAN, rembg) |
 | 📱 [**OS Utilities, macOS & Mobile**](https://github.com/stars/ridloabelian/lists/os-utilities-macos-mobile) | `102` | `███░░░░░░░` | macOS utilities & launchers, Android cloud/remote control (scrcpy, redroid), & computer-use sandboxes |
