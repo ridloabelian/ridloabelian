@@ -454,6 +454,12 @@ OVERRIDES: dict[str, str] = {
     "succinctlabs/sp1": "quant-trading-markets-web3",
     "firstcontributions/first-contributions": "awesome-lists-resources",
     "Lemxy/WinRust": "os-utilities-macos-mobile",
+    "344ts/pojia": "cybersecurity-osint-red-team",
+    "xiaoku6/dsh-armor-gen5": "cybersecurity-osint-red-team",
+    "Bailan766/wb-armor": "cybersecurity-osint-red-team",
+    "wubing733-prog/agent-pojia": "mcp-servers-agent-skills",
+    "ninetyhe-90/de-armor": "cybersecurity-osint-red-team",
+    "gsjz20/pojia-ai": "cybersecurity-osint-red-team",
 }
 
 
