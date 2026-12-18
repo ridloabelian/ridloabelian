@@ -447,6 +447,13 @@ OVERRIDES: dict[str, str] = {
     "xikhar/terrabanana": "motion-graphics-video-3d",
     "HisMax/RedInk": "creative-multimodal-ai",
     "ds-kimi/keytremor": "cybersecurity-osint-red-team",
+    "farion1231/cc-switch": "ai-agents-coding-assistants",
+    "Continuum-AI-Corp/OrcaRouter-Lite": "llms-local-inference-rag",
+    "lymvista/DeskDive": "ai-agents-coding-assistants",
+    "karpathy/nanochat": "llms-local-inference-rag",
+    "succinctlabs/sp1": "quant-trading-markets-web3",
+    "firstcontributions/first-contributions": "awesome-lists-resources",
+    "Lemxy/WinRust": "os-utilities-macos-mobile",
 }
 
 
