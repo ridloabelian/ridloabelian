@@ -460,6 +460,7 @@ OVERRIDES: dict[str, str] = {
     "wubing733-prog/agent-pojia": "mcp-servers-agent-skills",
     "ninetyhe-90/de-armor": "cybersecurity-osint-red-team",
     "gsjz20/pojia-ai": "cybersecurity-osint-red-team",
+    "prettier/prettier": "devtools-cli-terminal",
 }
 
 
