@@ -446,6 +446,7 @@ OVERRIDES: dict[str, str] = {
     "gemini-cli-extensions/ralph": "ai-agents-coding-assistants",
     "xikhar/terrabanana": "motion-graphics-video-3d",
     "HisMax/RedInk": "creative-multimodal-ai",
+    "ds-kimi/keytremor": "cybersecurity-osint-red-team",
 }
 
 
