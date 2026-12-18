@@ -461,6 +461,23 @@ OVERRIDES: dict[str, str] = {
     "ninetyhe-90/de-armor": "cybersecurity-osint-red-team",
     "gsjz20/pojia-ai": "cybersecurity-osint-red-team",
     "prettier/prettier": "devtools-cli-terminal",
+    "Anjok07/ultimatevocalremovergui": "creative-multimodal-ai",
+    "nomadkaraoke/python-audio-separator": "creative-multimodal-ai",
+    "sonic-pi-net/sonic-pi": "creative-multimodal-ai",
+    "VCVRack/Rack": "creative-multimodal-ai",
+    "surge-synthesizer/surge": "creative-multimodal-ai",
+    "mtytel/vital": "creative-multimodal-ai",
+    "LMMS/lmms": "creative-multimodal-ai",
+    "hydrogen-music/hydrogen": "creative-multimodal-ai",
+    "milkytracker/MilkyTracker": "creative-multimodal-ai",
+    "mixxxdj/mixxx": "creative-multimodal-ai",
+    "audacity/audacity": "creative-multimodal-ai",
+    "Ardour/ardour": "creative-multimodal-ai",
+    "spotify/basic-pitch": "creative-multimodal-ai",
+    "spotify/pedalboard": "creative-multimodal-ai",
+    "MTG/essentia": "creative-multimodal-ai",
+    "musescore/MuseScore": "creative-multimodal-ai",
+    "juce-framework/JUCE": "creative-multimodal-ai",
 }
 
 
