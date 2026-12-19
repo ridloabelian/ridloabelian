@@ -1,0 +1,128 @@
+{
+  "username": "ridloabelian",
+  "display_name": "Ridlo Abelian",
+  "location": "Bandung, Indonesia",
+  "generated_at_utc": "2026-12-19T14:21:00Z",
+  "today_local": "2026-12-19",
+  "tz_offset_hours": 7,
+  "years_ago": 13,
+  "first_date": "2013-06-20",
+  "total_range": "Jun 20, 2013 - Present",
+  "all_time_total": 15888,
+  "gql_all_time": 15886,
+  "last_year_total": 4488,
+  "active_days_12m": 273,
+  "public_repos": 184,
+  "total_stars": 33,
+  "total_commits": 921,
+  "total_restricted": 13919,
+  "total_prs": 328,
+  "current_streak": 22,
+  "current_range": "Nov 28 - Dec 19",
+  "longest_streak": 22,
+  "longest_range": "Nov 28 - Dec 19",
+  "monthly_series": [
+    [
+      "26/01",
+      216
+    ],
+    [
+      "26/02",
+      157
+    ],
+    [
+      "26/03",
+      251
+    ],
+    [
+      "26/04",
+      158
+    ],
+    [
+      "26/05",
+      211
+    ],
+    [
+      "26/06",
+      268
+    ],
+    [
+      "26/07",
+      261
+    ],
+    [
+      "26/08",
+      202
+    ],
+    [
+      "26/09",
+      238
+    ],
+    [
+      "26/10",
+      273
+    ],
+    [
+      "26/11",
+      646
+    ],
+    [
+      "26/12",
+      1532
+    ]
+  ],
+  "tagged_repos": 82,
+  "languages": [
+    {
+      "name": "Python",
+      "count": 39,
+      "color": "#3572A5"
+    },
+    {
+      "name": "TypeScript",
+      "count": 23,
+      "color": "#3178c6"
+    },
+    {
+      "name": "JavaScript",
+      "count": 5,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "HTML",
+      "count": 3,
+      "color": "#e34c26"
+    },
+    {
+      "name": "Rust",
+      "count": 3,
+      "color": "#dea584"
+    },
+    {
+      "name": "Go",
+      "count": 3,
+      "color": "#00ADD8"
+    },
+    {
+      "name": "Other",
+      "count": 6,
+      "color": "#8b949e"
+    }
+  ],
+  "sources_by_year": {
+    "2013": "web_html",
+    "2014": "web_html",
+    "2015": "web_html",
+    "2016": "web_html",
+    "2017": "web_html",
+    "2018": "web_html",
+    "2019": "web_html",
+    "2020": "web_html",
+    "2021": "web_html",
+    "2022": "web_html",
+    "2023": "web_html",
+    "2024": "web_html",
+    "2025": "web_html",
+    "2026": "web_html"
+  }
+}
