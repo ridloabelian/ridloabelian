@@ -478,6 +478,9 @@ OVERRIDES: dict[str, str] = {
     "MTG/essentia": "creative-multimodal-ai",
     "musescore/MuseScore": "creative-multimodal-ai",
     "juce-framework/JUCE": "creative-multimodal-ai",
+    "qybaihe/botark": "ai-agents-coding-assistants",
+    "nickvasilescu/os1-her": "ai-agents-coding-assistants",
+    "iamsupersocks/grokbot-hermes-bridge": "mcp-servers-agent-skills",
 }
 
 
